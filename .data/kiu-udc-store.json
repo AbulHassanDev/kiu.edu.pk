@@ -1,0 +1,2595 @@
+{
+  "schemaVersion": 1,
+  "users": [
+    {
+      "id": "USR-STU-001",
+      "authUid": "demo-auth-stu-001",
+      "email": "amina.karim.demo@kiu.edu.pk",
+      "displayName": "Amina Karim (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": false,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-STU-002",
+      "authUid": "demo-auth-stu-002",
+      "email": "tariq.mahmood.demo@kiu.edu.pk",
+      "displayName": "Tariq Mahmood (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": false,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-STU-003",
+      "authUid": "demo-auth-stu-003",
+      "email": "zoya.ali.demo@kiu.edu.pk",
+      "displayName": "Zoya Ali (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": false,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-FAC-001",
+      "authUid": "demo-auth-fac-001",
+      "email": "salman.abbas.demo@kiu.edu.pk",
+      "displayName": "Dr. Salman Abbas (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-FAC-002",
+      "authUid": "demo-auth-fac-002",
+      "email": "mehreen.jahan.demo@kiu.edu.pk",
+      "displayName": "Ms. Mehreen Jahan (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-HOD-001",
+      "authUid": "demo-auth-hod-001",
+      "email": "nadia.baig.demo@kiu.edu.pk",
+      "displayName": "Prof. Dr. Nadia Baig (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-DEAN-001",
+      "authUid": "demo-auth-dean-001",
+      "email": "farooq.hussain.demo@kiu.edu.pk",
+      "displayName": "Prof. Dr. Farooq Hussain (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-CTRL-001",
+      "authUid": "demo-auth-ctrl-001",
+      "email": "controller.demo@kiu.edu.pk",
+      "displayName": "Tariq Aziz — Controller (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-QEC-001",
+      "authUid": "demo-auth-qec-001",
+      "email": "saima.mir.demo@kiu.edu.pk",
+      "displayName": "Dr. Saima Mir — QEC (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-FIN-001",
+      "authUid": "demo-auth-fin-001",
+      "email": "kamran.ali.demo@kiu.edu.pk",
+      "displayName": "Kamran Ali — Finance (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-REG-001",
+      "authUid": "demo-auth-reg-001",
+      "email": "zubair.shah.demo@kiu.edu.pk",
+      "displayName": "Zubair Shah — Registrar (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-IT-001",
+      "authUid": "demo-auth-it-001",
+      "email": "bilal.karim.demo@kiu.edu.pk",
+      "displayName": "Bilal Karim — IT Desk (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-SYS-001",
+      "authUid": "demo-auth-sys-001",
+      "email": "imran.raza.demo@kiu.edu.pk",
+      "displayName": "Imran Raza — SysAdmin (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "USR-VC-001",
+      "authUid": "demo-auth-vc-001",
+      "email": "vc.demo@kiu.edu.pk",
+      "displayName": "Prof. Dr. Aslam Khan — VC (Demo)",
+      "status": "ACTIVE",
+      "mfaEnabled": true,
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "lastLoginAt": "2026-12-15T09:00:00.000Z"
+    }
+  ],
+  "roleAssignments": [
+    {
+      "id": "RA-001",
+      "userId": "USR-STU-001",
+      "role": "STUDENT",
+      "campusId": "CMP-GILGIT",
+      "departmentId": "DEPT-CS",
+      "validFrom": "2024-09-01",
+      "grantedBy": "USR-REG-001",
+      "active": true
+    },
+    {
+      "id": "RA-002",
+      "userId": "USR-STU-002",
+      "role": "STUDENT",
+      "campusId": "CMP-HUNZA",
+      "departmentId": "DEPT-BBA",
+      "validFrom": "2025-09-01",
+      "grantedBy": "USR-REG-001",
+      "active": true
+    },
+    {
+      "id": "RA-003",
+      "userId": "USR-STU-003",
+      "role": "STUDENT",
+      "campusId": "CMP-GILGIT",
+      "departmentId": "DEPT-CS",
+      "validFrom": "2024-09-01",
+      "grantedBy": "USR-REG-001",
+      "active": true
+    },
+    {
+      "id": "RA-004",
+      "userId": "USR-FAC-001",
+      "role": "FACULTY",
+      "campusId": "CMP-GILGIT",
+      "facultyId": "FAC-CSIT",
+      "departmentId": "DEPT-CS",
+      "validFrom": "2022-01-01",
+      "grantedBy": "USR-REG-001",
+      "active": true
+    },
+    {
+      "id": "RA-005",
+      "userId": "USR-FAC-002",
+      "role": "FACULTY",
+      "campusId": "CMP-HUNZA",
+      "facultyId": "FAC-MGMT",
+      "departmentId": "DEPT-BBA",
+      "validFrom": "2023-01-01",
+      "grantedBy": "USR-REG-001",
+      "active": true
+    },
+    {
+      "id": "RA-006",
+      "userId": "USR-HOD-001",
+      "role": "HOD",
+      "campusId": "CMP-GILGIT",
+      "facultyId": "FAC-CSIT",
+      "departmentId": "DEPT-CS",
+      "validFrom": "2024-01-01",
+      "grantedBy": "USR-REG-001",
+      "active": true
+    },
+    {
+      "id": "RA-007",
+      "userId": "USR-DEAN-001",
+      "role": "DEAN",
+      "campusId": "CMP-GILGIT",
+      "facultyId": "FAC-CSIT",
+      "validFrom": "2023-06-01",
+      "grantedBy": "USR-VC-001",
+      "active": true
+    },
+    {
+      "id": "RA-008",
+      "userId": "USR-CTRL-001",
+      "role": "CONTROLLER",
+      "campusId": "CMP-GILGIT",
+      "validFrom": "2023-01-01",
+      "grantedBy": "USR-VC-001",
+      "active": true
+    },
+    {
+      "id": "RA-009",
+      "userId": "USR-QEC-001",
+      "role": "QEC",
+      "campusId": "CMP-GILGIT",
+      "validFrom": "2023-01-01",
+      "grantedBy": "USR-VC-001",
+      "active": true
+    },
+    {
+      "id": "RA-010",
+      "userId": "USR-FIN-001",
+      "role": "FINANCE",
+      "campusId": "CMP-GILGIT",
+      "validFrom": "2023-01-01",
+      "grantedBy": "USR-VC-001",
+      "active": true
+    },
+    {
+      "id": "RA-011",
+      "userId": "USR-REG-001",
+      "role": "REGISTRAR",
+      "campusId": "CMP-GILGIT",
+      "validFrom": "2023-01-01",
+      "grantedBy": "USR-VC-001",
+      "active": true
+    },
+    {
+      "id": "RA-012",
+      "userId": "USR-IT-001",
+      "role": "IT_SUPPORT",
+      "campusId": "CMP-GILGIT",
+      "validFrom": "2024-01-01",
+      "grantedBy": "USR-SYS-001",
+      "active": true
+    },
+    {
+      "id": "RA-013",
+      "userId": "USR-SYS-001",
+      "role": "SYSTEM_ADMIN",
+      "campusId": "CMP-GILGIT",
+      "validFrom": "2022-01-01",
+      "grantedBy": "USR-VC-001",
+      "active": true
+    },
+    {
+      "id": "RA-014",
+      "userId": "USR-VC-001",
+      "role": "VC",
+      "campusId": "CMP-GILGIT",
+      "validFrom": "2022-01-01",
+      "grantedBy": "USR-SYS-001",
+      "active": true
+    }
+  ],
+  "studentProfiles": [
+    {
+      "id": "SP-001",
+      "userId": "USR-STU-001",
+      "studentNumber": "DEMO-2026-001",
+      "programId": "PRG-BSCS",
+      "cohortId": "FA24-CS",
+      "campusId": "CMP-GILGIT",
+      "departmentId": "DEPT-CS",
+      "semesterNumber": 5,
+      "cgpa": 3.65,
+      "status": "Active"
+    },
+    {
+      "id": "SP-002",
+      "userId": "USR-STU-002",
+      "studentNumber": "DEMO-2026-002",
+      "programId": "PRG-BBA",
+      "cohortId": "FA25-BBA",
+      "campusId": "CMP-HUNZA",
+      "departmentId": "DEPT-BBA",
+      "semesterNumber": 3,
+      "cgpa": 3.18,
+      "status": "Active"
+    },
+    {
+      "id": "SP-003",
+      "userId": "USR-STU-003",
+      "studentNumber": "DEMO-2026-003",
+      "programId": "PRG-BSCS",
+      "cohortId": "FA24-CS",
+      "campusId": "CMP-GILGIT",
+      "departmentId": "DEPT-CS",
+      "semesterNumber": 5,
+      "cgpa": 3.42,
+      "status": "Active"
+    }
+  ],
+  "staffProfiles": [
+    {
+      "id": "STF-001",
+      "userId": "USR-FAC-001",
+      "staffNumber": "STF-DEMO-101",
+      "campusId": "CMP-GILGIT",
+      "facultyId": "FAC-CSIT",
+      "departmentId": "DEPT-CS",
+      "designation": "Assistant Professor",
+      "status": "Active"
+    },
+    {
+      "id": "STF-002",
+      "userId": "USR-FAC-002",
+      "staffNumber": "STF-DEMO-102",
+      "campusId": "CMP-HUNZA",
+      "facultyId": "FAC-MGMT",
+      "departmentId": "DEPT-BBA",
+      "designation": "Lecturer",
+      "status": "Active"
+    },
+    {
+      "id": "STF-003",
+      "userId": "USR-HOD-001",
+      "staffNumber": "STF-DEMO-103",
+      "campusId": "CMP-GILGIT",
+      "facultyId": "FAC-CSIT",
+      "departmentId": "DEPT-CS",
+      "designation": "Professor & HOD",
+      "status": "Active"
+    },
+    {
+      "id": "STF-004",
+      "userId": "USR-DEAN-001",
+      "staffNumber": "STF-DEMO-104",
+      "campusId": "CMP-GILGIT",
+      "facultyId": "FAC-CSIT",
+      "departmentId": "DEPT-CS",
+      "designation": "Dean FCSIT",
+      "status": "Active"
+    }
+  ],
+  "campuses": [
+    {
+      "id": "CMP-GILGIT",
+      "code": "GLT",
+      "name": "Main Campus Gilgit",
+      "location": "University Road, Gilgit",
+      "active": true
+    },
+    {
+      "id": "CMP-HUNZA",
+      "code": "HNZ",
+      "name": "Hunza Sub-Campus",
+      "location": "Karimabad, Hunza",
+      "active": true
+    }
+  ],
+  "faculties": [
+    {
+      "id": "FAC-CSIT",
+      "code": "FCSIT",
+      "name": "Faculty of Computing & Information Sciences",
+      "campusId": "CMP-GILGIT",
+      "deanUserId": "USR-DEAN-001",
+      "active": true
+    },
+    {
+      "id": "FAC-MGMT",
+      "code": "FMSS",
+      "name": "Faculty of Management & Social Sciences",
+      "campusId": "CMP-HUNZA",
+      "active": true
+    },
+    {
+      "id": "FAC-NAT",
+      "code": "FNS",
+      "name": "Faculty of Natural Sciences",
+      "campusId": "CMP-GILGIT",
+      "active": true
+    }
+  ],
+  "departments": [
+    {
+      "id": "DEPT-CS",
+      "code": "CS",
+      "name": "Computer Science",
+      "facultyId": "FAC-CSIT",
+      "campusId": "CMP-GILGIT",
+      "hodUserId": "USR-HOD-001",
+      "active": true
+    },
+    {
+      "id": "DEPT-SE",
+      "code": "SE",
+      "name": "Software Engineering",
+      "facultyId": "FAC-CSIT",
+      "campusId": "CMP-GILGIT",
+      "hodUserId": "USR-HOD-001",
+      "active": true
+    },
+    {
+      "id": "DEPT-BBA",
+      "code": "BBA",
+      "name": "Business Administration",
+      "facultyId": "FAC-MGMT",
+      "campusId": "CMP-HUNZA",
+      "active": true
+    },
+    {
+      "id": "DEPT-MATH",
+      "code": "MATH",
+      "name": "Mathematics",
+      "facultyId": "FAC-NAT",
+      "campusId": "CMP-GILGIT",
+      "active": true
+    },
+    {
+      "id": "DEPT-ENV",
+      "code": "ENV",
+      "name": "Environmental Sciences",
+      "facultyId": "FAC-NAT",
+      "campusId": "CMP-GILGIT",
+      "active": true
+    }
+  ],
+  "programs": [
+    {
+      "id": "PRG-BSCS",
+      "code": "BSCS",
+      "title": "BS Computer Science",
+      "departmentId": "DEPT-CS",
+      "creditHoursRequired": 132,
+      "curriculumVersion": "2024-v2",
+      "active": true
+    },
+    {
+      "id": "PRG-BSSE",
+      "code": "BSSE",
+      "title": "BS Software Engineering",
+      "departmentId": "DEPT-SE",
+      "creditHoursRequired": 134,
+      "curriculumVersion": "2024-v2",
+      "active": true
+    },
+    {
+      "id": "PRG-BBA",
+      "code": "BBA",
+      "title": "Bachelor of Business Administration",
+      "departmentId": "DEPT-BBA",
+      "creditHoursRequired": 128,
+      "curriculumVersion": "2023-v1",
+      "active": true
+    },
+    {
+      "id": "PRG-BSMATH",
+      "code": "BS-MATH",
+      "title": "BS Mathematics",
+      "departmentId": "DEPT-MATH",
+      "creditHoursRequired": 130,
+      "curriculumVersion": "2024-v1",
+      "active": true
+    }
+  ],
+  "academicTerms": [
+    {
+      "id": "TERM-2026-FALL",
+      "code": "FALL-2026",
+      "year": 2026,
+      "semester": "Fall",
+      "startDate": "2026-09-01",
+      "endDate": "2027-01-15",
+      "registrationOpen": true,
+      "status": "Active"
+    },
+    {
+      "id": "TERM-2026-SPRING",
+      "code": "SPRING-2026",
+      "year": 2026,
+      "semester": "Spring",
+      "startDate": "2026-02-01",
+      "endDate": "2026-06-20",
+      "registrationOpen": false,
+      "status": "Completed"
+    }
+  ],
+  "courses": [
+    {
+      "id": "CRS-CS301",
+      "programId": "PRG-BSCS",
+      "departmentId": "DEPT-CS",
+      "courseCode": "CS-301",
+      "title": "Distributed Systems & Cloud Computing",
+      "creditHours": 3,
+      "prerequisites": [
+        "CS-201"
+      ],
+      "curriculumVersion": "2024-v2",
+      "description": "Consensus, replication, fault tolerance, and low-bandwidth resilient distributed services."
+    },
+    {
+      "id": "CRS-CS305",
+      "programId": "PRG-BSCS",
+      "departmentId": "DEPT-CS",
+      "courseCode": "CS-305",
+      "title": "Database Management Systems",
+      "creditHours": 4,
+      "prerequisites": [
+        "CS-202"
+      ],
+      "curriculumVersion": "2024-v2",
+      "description": "Relational algebra, normalization, ACID transactions, indexing, and query optimization."
+    },
+    {
+      "id": "CRS-SE302",
+      "programId": "PRG-BSSE",
+      "departmentId": "DEPT-SE",
+      "courseCode": "SE-302",
+      "title": "Software Quality Assurance",
+      "creditHours": 3,
+      "prerequisites": [
+        "SE-201"
+      ],
+      "curriculumVersion": "2024-v2",
+      "description": "Verification, test automation, accessibility auditing, and institutional compliance."
+    },
+    {
+      "id": "CRS-BBA204",
+      "programId": "PRG-BBA",
+      "departmentId": "DEPT-BBA",
+      "courseCode": "BBA-204",
+      "title": "Mountain Tourism & Sustainable Enterprise",
+      "creditHours": 3,
+      "prerequisites": [
+        "BBA-101"
+      ],
+      "curriculumVersion": "2023-v1",
+      "description": "Regional enterprise economics, hospitality supply chains, and sustainability in Gilgit-Baltistan."
+    },
+    {
+      "id": "CRS-CS201",
+      "programId": "PRG-BSCS",
+      "departmentId": "DEPT-CS",
+      "courseCode": "CS-201",
+      "title": "Data Structures & Algorithms",
+      "creditHours": 4,
+      "prerequisites": [
+        "CS-102"
+      ],
+      "curriculumVersion": "2024-v2",
+      "description": "Trees, graphs, asymptotic analysis, and algorithmic problem solving."
+    }
+  ],
+  "courseOfferings": [
+    {
+      "id": "OFF-CS301-FA26",
+      "courseId": "CRS-CS301",
+      "termId": "TERM-2026-FALL",
+      "campusId": "CMP-GILGIT",
+      "departmentId": "DEPT-CS",
+      "section": "A",
+      "instructorIds": [
+        "USR-FAC-001"
+      ],
+      "capacity": 45,
+      "scheduleSlot": "Mon / Wed · 09:00 - 10:30",
+      "room": "Academic Block B-204",
+      "publishedState": "Published",
+      "clos": [
+        {
+          "code": "CLO-1",
+          "statement": "Model consistency and failure modes in distributed networks",
+          "ploCode": "PLO-2"
+        },
+        {
+          "code": "CLO-2",
+          "statement": "Design offline-resilient client-server synchronization protocols",
+          "ploCode": "PLO-3"
+        }
+      ],
+      "weeklyModules": [
+        {
+          "weekNumber": 1,
+          "title": "Foundations & Network Partitions",
+          "summary": "Partial failures, clock skew, and latency budgets in regional networks.",
+          "closMapped": [
+            "CLO-1"
+          ]
+        },
+        {
+          "weekNumber": 2,
+          "title": "Replication & Idempotent APIs",
+          "summary": "Leader-follower replication, idempotency keys, and retry safety.",
+          "closMapped": [
+            "CLO-1",
+            "CLO-2"
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "title": "Consensus & Raft State Machines",
+          "summary": "Leader election, log replication, and safety invariants.",
+          "closMapped": [
+            "CLO-1"
+          ]
+        },
+        {
+          "weekNumber": 4,
+          "title": "kjlkj ",
+          "summary": "klj lj l",
+          "closMapped": [
+            "CLO-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OFF-CS305-FA26",
+      "courseId": "CRS-CS305",
+      "termId": "TERM-2026-FALL",
+      "campusId": "CMP-GILGIT",
+      "departmentId": "DEPT-CS",
+      "section": "A",
+      "instructorIds": [
+        "USR-FAC-001"
+      ],
+      "capacity": 50,
+      "scheduleSlot": "Tue / Thu · 11:00 - 12:30",
+      "room": "CS Lab 02",
+      "publishedState": "Published",
+      "clos": [
+        {
+          "code": "CLO-1",
+          "statement": "Normalize relational schemas to BCNF with referential integrity",
+          "ploCode": "PLO-2"
+        },
+        {
+          "code": "CLO-2",
+          "statement": "Implement ACID transactions and audit trails in PostgreSQL",
+          "ploCode": "PLO-4"
+        }
+      ],
+      "weeklyModules": [
+        {
+          "weekNumber": 1,
+          "title": "Relational Model & Foreign Keys",
+          "summary": "Keys, constraints, and institutional data modeling.",
+          "closMapped": [
+            "CLO-1"
+          ]
+        },
+        {
+          "weekNumber": 2,
+          "title": "Transactions & Isolation Levels",
+          "summary": "Concurrency anomalies, locks, and MVCC.",
+          "closMapped": [
+            "CLO-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OFF-SE302-FA26",
+      "courseId": "CRS-SE302",
+      "termId": "TERM-2026-FALL",
+      "campusId": "CMP-GILGIT",
+      "departmentId": "DEPT-SE",
+      "section": "A",
+      "instructorIds": [
+        "USR-FAC-001"
+      ],
+      "capacity": 40,
+      "scheduleSlot": "Fri · 09:00 - 12:00",
+      "room": "SE Seminar Room 101",
+      "publishedState": "Published",
+      "clos": [
+        {
+          "code": "CLO-1",
+          "statement": "Execute RBAC/ABAC negative authorization test suites",
+          "ploCode": "PLO-5"
+        }
+      ],
+      "weeklyModules": [
+        {
+          "weekNumber": 1,
+          "title": "Verification Pyramid & Negative Testing",
+          "summary": "Unit, integration, E2E, and security gate testing.",
+          "closMapped": [
+            "CLO-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OFF-BBA204-FA26",
+      "courseId": "CRS-BBA204",
+      "termId": "TERM-2026-FALL",
+      "campusId": "CMP-HUNZA",
+      "departmentId": "DEPT-BBA",
+      "section": "A",
+      "instructorIds": [
+        "USR-FAC-002"
+      ],
+      "capacity": 35,
+      "scheduleSlot": "Mon / Wed · 14:00 - 15:30",
+      "room": "Hunza Block H-12",
+      "publishedState": "Published",
+      "clos": [
+        {
+          "code": "CLO-1",
+          "statement": "Evaluate regional enterprise value chains",
+          "ploCode": "PLO-1"
+        }
+      ],
+      "weeklyModules": [
+        {
+          "weekNumber": 1,
+          "title": "Karakoram Regional Enterprise Overview",
+          "summary": "Supply chain resilience in high-altitude corridors.",
+          "closMapped": [
+            "CLO-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OFF-CS201-SP26",
+      "courseId": "CRS-CS201",
+      "termId": "TERM-2026-SPRING",
+      "campusId": "CMP-GILGIT",
+      "departmentId": "DEPT-CS",
+      "section": "A",
+      "instructorIds": [
+        "USR-FAC-001"
+      ],
+      "capacity": 50,
+      "scheduleSlot": "Completed · Spring 2026",
+      "room": "Academic Block B-102",
+      "publishedState": "Archived",
+      "clos": [
+        {
+          "code": "CLO-1",
+          "statement": "Analyze time/space trade-offs in tree and graph algorithms",
+          "ploCode": "PLO-1"
+        }
+      ],
+      "weeklyModules": [
+        {
+          "weekNumber": 1,
+          "title": "Asymptotic Complexity & Recursion",
+          "summary": "Completed archive.",
+          "closMapped": [
+            "CLO-1"
+          ]
+        }
+      ]
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "ENR-001",
+      "studentId": "USR-STU-001",
+      "offeringId": "OFF-CS301-FA26",
+      "termId": "TERM-2026-FALL",
+      "status": "Enrolled",
+      "enrolledAt": "2026-09-02T08:00:00.000Z",
+      "sourceSystemId": "KIU-PILOT-SEED"
+    },
+    {
+      "id": "ENR-002",
+      "studentId": "USR-STU-001",
+      "offeringId": "OFF-CS305-FA26",
+      "termId": "TERM-2026-FALL",
+      "status": "Enrolled",
+      "enrolledAt": "2026-09-02T08:00:00.000Z",
+      "sourceSystemId": "KIU-PILOT-SEED"
+    },
+    {
+      "id": "ENR-003",
+      "studentId": "USR-STU-001",
+      "offeringId": "OFF-SE302-FA26",
+      "termId": "TERM-2026-FALL",
+      "status": "Enrolled",
+      "enrolledAt": "2026-09-02T08:00:00.000Z",
+      "sourceSystemId": "KIU-PILOT-SEED"
+    },
+    {
+      "id": "ENR-004",
+      "studentId": "USR-STU-003",
+      "offeringId": "OFF-CS301-FA26",
+      "termId": "TERM-2026-FALL",
+      "status": "Enrolled",
+      "enrolledAt": "2026-09-02T08:05:00.000Z",
+      "sourceSystemId": "KIU-PILOT-SEED"
+    },
+    {
+      "id": "ENR-005",
+      "studentId": "USR-STU-003",
+      "offeringId": "OFF-CS305-FA26",
+      "termId": "TERM-2026-FALL",
+      "status": "Enrolled",
+      "enrolledAt": "2026-09-02T08:05:00.000Z",
+      "sourceSystemId": "KIU-PILOT-SEED"
+    },
+    {
+      "id": "ENR-006",
+      "studentId": "USR-STU-002",
+      "offeringId": "OFF-BBA204-FA26",
+      "termId": "TERM-2026-FALL",
+      "status": "Enrolled",
+      "enrolledAt": "2026-09-02T08:10:00.000Z",
+      "sourceSystemId": "KIU-PILOT-SEED"
+    },
+    {
+      "id": "ENR-007",
+      "studentId": "USR-STU-001",
+      "offeringId": "OFF-CS201-SP26",
+      "termId": "TERM-2026-SPRING",
+      "status": "Completed",
+      "enrolledAt": "2026-02-02T08:00:00.000Z",
+      "sourceSystemId": "KIU-PILOT-SEED"
+    },
+    {
+      "id": "ENR-008",
+      "studentId": "USR-STU-003",
+      "offeringId": "OFF-CS201-SP26",
+      "termId": "TERM-2026-SPRING",
+      "status": "Completed",
+      "enrolledAt": "2026-02-02T08:00:00.000Z",
+      "sourceSystemId": "KIU-PILOT-SEED"
+    }
+  ],
+  "courseMaterials": [
+    {
+      "id": "MAT-001",
+      "offeringId": "OFF-CS301-FA26",
+      "weekNumber": 1,
+      "title": "Week 1 Lecture Notes — Network Partitions & Timeouts (Compressed PDF)",
+      "type": "PDF",
+      "fileSizeKb": 340,
+      "objectStoragePath": "/demo-storage/cs301/w1-notes.pdf",
+      "visibility": "Enrolled",
+      "publishedAt": "2026-09-04T09:00:00.000Z",
+      "createdBy": "USR-FAC-001"
+    },
+    {
+      "id": "MAT-002",
+      "offeringId": "OFF-CS301-FA26",
+      "weekNumber": 2,
+      "title": "Idempotency Keys & Retry Queues Slides",
+      "type": "Slides",
+      "fileSizeKb": 480,
+      "objectStoragePath": "/demo-storage/cs301/w2-idempotency.pdf",
+      "visibility": "Enrolled",
+      "publishedAt": "2026-09-11T09:00:00.000Z",
+      "createdBy": "USR-FAC-001"
+    },
+    {
+      "id": "MAT-003",
+      "offeringId": "OFF-CS305-FA26",
+      "weekNumber": 1,
+      "title": "PostgreSQL Relational Modeling & Audit Trail Patterns",
+      "type": "Reading",
+      "fileSizeKb": 290,
+      "objectStoragePath": "/demo-storage/cs305/w1-relational.pdf",
+      "visibility": "Enrolled",
+      "publishedAt": "2026-09-05T10:00:00.000Z",
+      "createdBy": "USR-FAC-001"
+    },
+    {
+      "id": "MAT-004",
+      "offeringId": "OFF-SE302-FA26",
+      "weekNumber": 1,
+      "title": "OWASP ASVS 5.0 & RBAC Negative Test Matrix",
+      "type": "PDF",
+      "fileSizeKb": 220,
+      "objectStoragePath": "/demo-storage/se302/w1-asvs.pdf",
+      "visibility": "Enrolled",
+      "publishedAt": "2026-09-06T10:00:00.000Z",
+      "createdBy": "USR-FAC-001"
+    },
+    {
+      "id": "MAT-005",
+      "offeringId": "OFF-BBA204-FA26",
+      "weekNumber": 1,
+      "title": "Hunza Valley Cooperative Supply Case Study",
+      "type": "Reading",
+      "fileSizeKb": 195,
+      "objectStoragePath": "/demo-storage/bba204/w1-case.pdf",
+      "visibility": "Enrolled",
+      "publishedAt": "2026-09-06T11:00:00.000Z",
+      "createdBy": "USR-FAC-002"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "LEC-001",
+      "offeringId": "OFF-CS301-FA26",
+      "weekNumber": 1,
+      "title": "01. Designing for Unstable Links in Mountain Regions",
+      "durationMinutes": 34,
+      "lowBandwidthSizeMb": 14,
+      "hdAvailable": true,
+      "transcriptAvailable": true,
+      "publishedAt": "2026-09-04T12:00:00.000Z"
+    },
+    {
+      "id": "LEC-002",
+      "offeringId": "OFF-CS301-FA26",
+      "weekNumber": 2,
+      "title": "02. Queued Sync & Server Acknowledgement Receipts",
+      "durationMinutes": 41,
+      "lowBandwidthSizeMb": 18,
+      "hdAvailable": true,
+      "transcriptAvailable": true,
+      "publishedAt": "2026-09-11T12:00:00.000Z"
+    },
+    {
+      "id": "LEC-003",
+      "offeringId": "OFF-CS305-FA26",
+      "weekNumber": 1,
+      "title": "01. Immutable Ledgers & Integer Minor Units",
+      "durationMinutes": 29,
+      "lowBandwidthSizeMb": 11,
+      "hdAvailable": false,
+      "transcriptAvailable": true,
+      "publishedAt": "2026-09-05T14:00:00.000Z"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "DSC-001",
+      "offeringId": "OFF-CS301-FA26",
+      "authorId": "USR-FAC-001",
+      "authorDisplayName": "Dr. Salman Abbas (Demo)",
+      "authorRoleLabel": "Instructor",
+      "title": "Low-Bandwidth Assignment Submission Window",
+      "body": "Students connecting from Upper Hunza or Skardu with intermittent 3G/4G can compose drafts offline in the Assignments tab. Your draft saves locally and queues safely until server receipt confirmation.",
+      "isAnnouncement": true,
+      "createdAt": "2026-12-10T08:30:00.000Z"
+    },
+    {
+      "id": "DSC-002",
+      "offeringId": "OFF-CS301-FA26",
+      "authorId": "USR-STU-001",
+      "authorDisplayName": "Amina Karim (Demo)",
+      "authorRoleLabel": "Student",
+      "title": "Clarification on Idempotency Key Format",
+      "body": "Should our Assignment 2 design include client-generated UUIDv4 idempotency headers on retry?",
+      "isAnnouncement": false,
+      "createdAt": "2026-12-11T14:15:00.000Z"
+    }
+  ],
+  "attendanceSessions": [
+    {
+      "id": "ATT-SES-001",
+      "offeringId": "OFF-CS301-FA26",
+      "sessionAt": "2026-12-08T09:00:00.000Z",
+      "topic": "Consensus & Raft Leader Election",
+      "state": "Submitted",
+      "markedBy": "USR-FAC-001",
+      "submittedAt": "2026-12-08T10:35:00.000Z"
+    },
+    {
+      "id": "ATT-SES-002",
+      "offeringId": "OFF-CS301-FA26",
+      "sessionAt": "2026-12-10T09:00:00.000Z",
+      "topic": "Idempotent Retry Queues Lab",
+      "state": "Submitted",
+      "markedBy": "USR-FAC-001",
+      "submittedAt": "2026-12-10T10:32:00.000Z"
+    },
+    {
+      "id": "ATT-SES-003",
+      "offeringId": "OFF-CS305-FA26",
+      "sessionAt": "2026-12-09T11:00:00.000Z",
+      "topic": "ACID Isolation & Audit Logging",
+      "state": "Submitted",
+      "markedBy": "USR-FAC-001",
+      "submittedAt": "2026-12-09T12:30:00.000Z"
+    }
+  ],
+  "attendanceRecords": [
+    {
+      "id": "ATT-REC-001",
+      "sessionId": "ATT-SES-001",
+      "offeringId": "OFF-CS301-FA26",
+      "studentId": "USR-STU-001",
+      "status": "Present",
+      "originalStatus": "Present",
+      "markedBy": "USR-FAC-001",
+      "updatedAt": "2026-12-08T10:35:00.000Z"
+    },
+    {
+      "id": "ATT-REC-002",
+      "sessionId": "ATT-SES-001",
+      "offeringId": "OFF-CS301-FA26",
+      "studentId": "USR-STU-003",
+      "status": "Absent",
+      "originalStatus": "Absent",
+      "markedBy": "USR-FAC-001",
+      "updatedAt": "2026-12-08T10:35:00.000Z"
+    },
+    {
+      "id": "ATT-REC-003",
+      "sessionId": "ATT-SES-002",
+      "offeringId": "OFF-CS301-FA26",
+      "studentId": "USR-STU-001",
+      "status": "Present",
+      "originalStatus": "Present",
+      "markedBy": "USR-FAC-001",
+      "updatedAt": "2026-12-10T10:32:00.000Z"
+    },
+    {
+      "id": "ATT-REC-004",
+      "sessionId": "ATT-SES-002",
+      "offeringId": "OFF-CS301-FA26",
+      "studentId": "USR-STU-003",
+      "status": "Late",
+      "originalStatus": "Late",
+      "markedBy": "USR-FAC-001",
+      "updatedAt": "2026-12-10T10:32:00.000Z"
+    },
+    {
+      "id": "ATT-REC-005",
+      "sessionId": "ATT-SES-003",
+      "offeringId": "OFF-CS305-FA26",
+      "studentId": "USR-STU-001",
+      "status": "Present",
+      "originalStatus": "Present",
+      "markedBy": "USR-FAC-001",
+      "updatedAt": "2026-12-09T12:30:00.000Z"
+    },
+    {
+      "id": "ATT-REC-006",
+      "sessionId": "ATT-SES-003",
+      "offeringId": "OFF-CS305-FA26",
+      "studentId": "USR-STU-003",
+      "status": "Present",
+      "originalStatus": "Present",
+      "markedBy": "USR-FAC-001",
+      "updatedAt": "2026-12-09T12:30:00.000Z"
+    }
+  ],
+  "attendanceCorrectionRequests": [
+    {
+      "id": "ACR-001",
+      "sessionId": "ATT-SES-001",
+      "recordId": "ATT-REC-002",
+      "offeringId": "OFF-CS301-FA26",
+      "studentId": "USR-STU-003",
+      "priorStatus": "Absent",
+      "requestedStatus": "Excused",
+      "reason": "Student represented KIU CS Dept at Gilgit-Baltistan Hackathon; official duty slip verified.",
+      "requestedBy": "USR-FAC-001",
+      "status": "Pending",
+      "createdAt": "2026-12-12T11:00:00.000Z"
+    }
+  ],
+  "rubrics": [
+    {
+      "id": "RUB-001",
+      "offeringId": "OFF-CS301-FA26",
+      "title": "Distributed Sync Architecture Rubric (15 Marks)",
+      "criteria": [
+        {
+          "id": "CRIT-1",
+          "title": "Protocol Correctness & Idempotency",
+          "maxPoints": 6,
+          "description": "Handles retries without duplicate state mutation."
+        },
+        {
+          "id": "CRIT-2",
+          "title": "Low-Bandwidth Payload Discipline",
+          "maxPoints": 5,
+          "description": "Minimizes round trips and payload size."
+        },
+        {
+          "id": "CRIT-3",
+          "title": "Clarity & Failure Analysis",
+          "maxPoints": 4,
+          "description": "Documents conflict states and recovery."
+        }
+      ]
+    },
+    {
+      "id": "RUB-002",
+      "offeringId": "OFF-CS305-FA26",
+      "title": "Relational Schema & Audit Design Rubric (15 Marks)",
+      "criteria": [
+        {
+          "id": "CRIT-4",
+          "title": "3NF/BCNF Normalization & Keys",
+          "maxPoints": 8,
+          "description": "Proper foreign keys and integer minor unit money columns."
+        },
+        {
+          "id": "CRIT-5",
+          "title": "Audit Log Immutability",
+          "maxPoints": 7,
+          "description": "Append-only before/after tracking."
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "ASN-001",
+      "offeringId": "OFF-CS301-FA26",
+      "title": "Assignment 1: Offline-Resilient Sync Protocol Design",
+      "instructions": "Specify how a mobile student client queues assignment drafts under intermittent connectivity in Gilgit-Baltistan and ensures receipt confirmation only on server acknowledgement.",
+      "dueAt": "2026-12-28T23:59:00.000Z",
+      "maxMarks": 15,
+      "allowedFileTypes": [
+        ".pdf",
+        ".docx",
+        ".md",
+        ".txt"
+      ],
+      "maxSizeMb": 5,
+      "maxAttempts": 2,
+      "rubricId": "RUB-001",
+      "createdBy": "USR-FAC-001",
+      "createdAt": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "ASN-002",
+      "offeringId": "OFF-CS305-FA26",
+      "title": "Lab 2: University Fee Ledger Schema (Integer Paisa)",
+      "instructions": "Design a relational PostgreSQL schema for fee heads, challans, and reconciliation records using integer minor units (paisa) and immutable audit events.",
+      "dueAt": "2026-12-22T23:59:00.000Z",
+      "maxMarks": 15,
+      "allowedFileTypes": [
+        ".sql",
+        ".pdf",
+        ".txt"
+      ],
+      "maxSizeMb": 5,
+      "maxAttempts": 2,
+      "rubricId": "RUB-002",
+      "createdBy": "USR-FAC-001",
+      "createdAt": "2026-12-03T09:00:00.000Z"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "SUB-4EA91AAF",
+      "assignmentId": "ASN-001",
+      "offeringId": "OFF-CS301-FA26",
+      "studentId": "USR-STU-001",
+      "attemptNumber": 1,
+      "textResponse": "ojl lj",
+      "fileName": "solution_draft.pdf",
+      "fileType": ".pdf",
+      "fileSizeKb": 240,
+      "submittedAt": "2026-12-17T04:43:43.010Z",
+      "receiptId": "RCPT-2026-96893",
+      "status": "Submitted"
+    },
+    {
+      "id": "SUB-001",
+      "assignmentId": "ASN-002",
+      "offeringId": "OFF-CS305-FA26",
+      "studentId": "USR-STU-001",
+      "attemptNumber": 1,
+      "textResponse": "Implemented integer minor unit BIGINT columns (amount_paisa) with CHECK constraints and an append-only audit_events trigger.",
+      "fileName": "amina_fee_ledger_schema.sql",
+      "fileType": ".sql",
+      "fileSizeKb": 42,
+      "submittedAt": "2026-12-13T16:20:00.000Z",
+      "receiptId": "RCPT-2026-88412",
+      "status": "Submitted"
+    },
+    {
+      "id": "SUB-002",
+      "assignmentId": "ASN-001",
+      "offeringId": "OFF-CS301-FA26",
+      "studentId": "USR-STU-003",
+      "attemptNumber": 1,
+      "textResponse": "Proposed idempotent POST with client_request_id and local IndexedDB draft buffer.",
+      "fileName": "zoya_sync_protocol.pdf",
+      "fileType": ".pdf",
+      "fileSizeKb": 318,
+      "submittedAt": "2026-12-14T10:12:00.000Z",
+      "receiptId": "RCPT-2026-88504",
+      "status": "Submitted"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "QUIZ-001",
+      "offeringId": "OFF-CS301-FA26",
+      "title": "Low-Stakes Check: Offline Sync & CAP Trade-offs",
+      "timeLimitMinutes": 15,
+      "maxAttempts": 2,
+      "isLowStakes": true,
+      "published": true,
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "When a student client saves a draft while offline in Gilgit-Baltistan, what status label MUST the UI display?",
+          "options": [
+            "Submitted successfully",
+            "Saved on this device (not yet on KIU servers)",
+            "Graded by Faculty",
+            "Cleared"
+          ],
+          "correctOptionIndex": 1,
+          "points": 5
+        },
+        {
+          "id": "Q2",
+          "prompt": "Which mechanism prevents duplicate submission records when a flaky network retries a POST request?",
+          "options": [
+            "Client-side alert()",
+            "Idempotency key verified on the server",
+            "Storing passwords in localStorage",
+            "Disabling TLS"
+          ],
+          "correctOptionIndex": 1,
+          "points": 5
+        }
+      ]
+    }
+  ],
+  "quizAttempts": [
+    {
+      "id": "QATT-3EB9CD50",
+      "quizId": "QUIZ-001",
+      "offeringId": "OFF-CS301-FA26",
+      "studentId": "USR-STU-001",
+      "answers": {
+        "Q1": 0,
+        "Q2": 1
+      },
+      "score": 5,
+      "maxScore": 10,
+      "submittedAt": "2026-12-17T04:43:57.040Z",
+      "receiptId": "QRCPT-2026-41145"
+    }
+  ],
+  "gradeSheets": [
+    {
+      "id": "GS-CS301-FA26",
+      "offeringId": "OFF-CS301-FA26",
+      "termId": "TERM-2026-FALL",
+      "departmentId": "DEPT-CS",
+      "state": "Draft",
+      "entries": [
+        {
+          "studentId": "USR-STU-001",
+          "assignmentsScore": 26,
+          "quizzesScore": 9,
+          "midtermScore": 17,
+          "finalExamScore": 34,
+          "totalScore": 86,
+          "letterGrade": "A",
+          "gradePoints": 4,
+          "remarks": "Strong protocol analysis"
+        },
+        {
+          "studentId": "USR-STU-003",
+          "assignmentsScore": 24,
+          "quizzesScore": 8,
+          "midtermScore": 15,
+          "finalExamScore": 31,
+          "totalScore": 78,
+          "letterGrade": "B+",
+          "gradePoints": 3.3,
+          "remarks": "Good effort"
+        }
+      ],
+      "updatedAt": "2026-12-14T12:00:00.000Z",
+      "reviewerChain": []
+    },
+    {
+      "id": "GS-CS305-FA26",
+      "offeringId": "OFF-CS305-FA26",
+      "termId": "TERM-2026-FALL",
+      "departmentId": "DEPT-CS",
+      "state": "Submitted",
+      "submittedBy": "USR-FAC-001",
+      "submittedAt": "2026-12-13T17:00:00.000Z",
+      "entries": [
+        {
+          "studentId": "USR-STU-001",
+          "assignmentsScore": 27,
+          "quizzesScore": 9,
+          "midtermScore": 18,
+          "finalExamScore": 36,
+          "totalScore": 90,
+          "letterGrade": "A",
+          "gradePoints": 4,
+          "remarks": "Excellent relational design"
+        },
+        {
+          "studentId": "USR-STU-003",
+          "assignmentsScore": 23,
+          "quizzesScore": 8,
+          "midtermScore": 16,
+          "finalExamScore": 30,
+          "totalScore": 77,
+          "letterGrade": "B+",
+          "gradePoints": 3.3
+        }
+      ],
+      "reviewerChain": [
+        {
+          "actorId": "USR-FAC-001",
+          "actorRole": "FACULTY",
+          "action": "Submitted",
+          "note": "Submitted Fall 2026 CS-305 gradebook for HOD verification.",
+          "timestamp": "2026-12-13T17:00:00.000Z"
+        }
+      ],
+      "updatedAt": "2026-12-13T17:00:00.000Z"
+    },
+    {
+      "id": "GS-SE302-FA26",
+      "offeringId": "OFF-SE302-FA26",
+      "termId": "TERM-2026-FALL",
+      "departmentId": "DEPT-SE",
+      "state": "Department reviewed",
+      "submittedBy": "USR-FAC-001",
+      "submittedAt": "2026-12-12T10:00:00.000Z",
+      "entries": [
+        {
+          "studentId": "USR-STU-001",
+          "assignmentsScore": 25,
+          "quizzesScore": 9,
+          "midtermScore": 17,
+          "finalExamScore": 35,
+          "totalScore": 86,
+          "letterGrade": "A",
+          "gradePoints": 4
+        }
+      ],
+      "reviewerChain": [
+        {
+          "actorId": "USR-FAC-001",
+          "actorRole": "FACULTY",
+          "action": "Submitted",
+          "note": "Submitted for department review.",
+          "timestamp": "2026-12-12T10:00:00.000Z"
+        },
+        {
+          "actorId": "USR-HOD-001",
+          "actorRole": "HOD",
+          "action": "Department reviewed",
+          "note": "Verified rubric alignment and attendance eligibility.",
+          "timestamp": "2026-12-13T11:30:00.000Z"
+        }
+      ],
+      "updatedAt": "2026-12-13T11:30:00.000Z"
+    },
+    {
+      "id": "GS-CS201-SP26",
+      "offeringId": "OFF-CS201-SP26",
+      "termId": "TERM-2026-SPRING",
+      "departmentId": "DEPT-CS",
+      "state": "Published",
+      "submittedBy": "USR-FAC-001",
+      "submittedAt": "2026-06-15T10:00:00.000Z",
+      "entries": [
+        {
+          "studentId": "USR-STU-001",
+          "assignmentsScore": 27,
+          "quizzesScore": 9,
+          "midtermScore": 18,
+          "finalExamScore": 35,
+          "totalScore": 89,
+          "letterGrade": "A",
+          "gradePoints": 4
+        },
+        {
+          "studentId": "USR-STU-003",
+          "assignmentsScore": 24,
+          "quizzesScore": 8,
+          "midtermScore": 16,
+          "finalExamScore": 32,
+          "totalScore": 80,
+          "letterGrade": "A-",
+          "gradePoints": 3.7
+        }
+      ],
+      "reviewerChain": [
+        {
+          "actorId": "USR-FAC-001",
+          "actorRole": "FACULTY",
+          "action": "Submitted",
+          "note": "Spring 2026 final marks.",
+          "timestamp": "2026-06-15T10:00:00.000Z"
+        },
+        {
+          "actorId": "USR-HOD-001",
+          "actorRole": "HOD",
+          "action": "Department reviewed",
+          "note": "Checked.",
+          "timestamp": "2026-06-16T09:00:00.000Z"
+        },
+        {
+          "actorId": "USR-CTRL-001",
+          "actorRole": "CONTROLLER",
+          "action": "Published",
+          "note": "Official Controller publication.",
+          "timestamp": "2026-06-18T15:00:00.000Z"
+        }
+      ],
+      "updatedAt": "2026-06-18T15:00:00.000Z"
+    }
+  ],
+  "exams": [
+    {
+      "id": "EXM-001",
+      "termId": "TERM-2026-FALL",
+      "offeringId": "OFF-CS301-FA26",
+      "courseCode": "CS-301",
+      "courseTitle": "Distributed Systems & Cloud Computing",
+      "examType": "Final",
+      "examDate": "2027-01-05",
+      "startTime": "09:30 AM",
+      "room": "Main Examination Hall A",
+      "invigilator": "Dr. Salman Abbas (Demo)",
+      "minAttendancePct": 75,
+      "requireFeeClearance": true
+    },
+    {
+      "id": "EXM-002",
+      "termId": "TERM-2026-FALL",
+      "offeringId": "OFF-CS305-FA26",
+      "courseCode": "CS-305",
+      "courseTitle": "Database Management Systems",
+      "examType": "Final",
+      "examDate": "2027-01-08",
+      "startTime": "09:30 AM",
+      "room": "Main Examination Hall B",
+      "invigilator": "Prof. Nadia Baig (Demo)",
+      "minAttendancePct": 75,
+      "requireFeeClearance": true
+    },
+    {
+      "id": "EXM-003",
+      "termId": "TERM-2026-FALL",
+      "offeringId": "OFF-SE302-FA26",
+      "courseCode": "SE-302",
+      "courseTitle": "Software Quality Assurance",
+      "examType": "Final",
+      "examDate": "2027-01-11",
+      "startTime": "02:00 PM",
+      "room": "SE Hall 104",
+      "invigilator": "Dr. Salman Abbas (Demo)",
+      "minAttendancePct": 75,
+      "requireFeeClearance": true
+    }
+  ],
+  "results": [
+    {
+      "id": "RES-CS201-STU001",
+      "termId": "TERM-2026-SPRING",
+      "offeringId": "OFF-CS201-SP26",
+      "studentId": "USR-STU-001",
+      "totalMarks": 89,
+      "letterGrade": "A",
+      "gradePoints": 4,
+      "creditHours": 4,
+      "publicationState": "Published",
+      "publishedBy": "USR-CTRL-001",
+      "publishedAt": "2026-06-18T15:00:00.000Z"
+    },
+    {
+      "id": "RES-CS201-STU003",
+      "termId": "TERM-2026-SPRING",
+      "offeringId": "OFF-CS201-SP26",
+      "studentId": "USR-STU-003",
+      "totalMarks": 80,
+      "letterGrade": "A-",
+      "gradePoints": 3.7,
+      "creditHours": 4,
+      "publicationState": "Published",
+      "publishedBy": "USR-CTRL-001",
+      "publishedAt": "2026-06-18T15:00:00.000Z"
+    },
+    {
+      "id": "RES-CS305-STU001",
+      "termId": "TERM-2026-FALL",
+      "offeringId": "OFF-CS305-FA26",
+      "studentId": "USR-STU-001",
+      "totalMarks": 90,
+      "letterGrade": "A",
+      "gradePoints": 4,
+      "creditHours": 4,
+      "publicationState": "Unpublished"
+    }
+  ],
+  "resultAmendmentCases": [],
+  "feeHeads": [
+    {
+      "id": "FH-TUI",
+      "code": "TUI-SEM",
+      "title": "Semester Tuition Fee (Undergraduate)",
+      "amountPaisa": 3200000,
+      "mandatory": true,
+      "termApplicable": true,
+      "active": true
+    },
+    {
+      "id": "FH-LAB",
+      "code": "LAB-CS",
+      "title": "Computing & Network Lab Fee",
+      "amountPaisa": 450000,
+      "mandatory": true,
+      "termApplicable": true,
+      "active": true
+    },
+    {
+      "id": "FH-EXM",
+      "code": "EXM-FEE",
+      "title": "Semester Examination Fee",
+      "amountPaisa": 250000,
+      "mandatory": true,
+      "termApplicable": true,
+      "active": true
+    },
+    {
+      "id": "FH-LIB",
+      "code": "LIB-DIG",
+      "title": "Digital Library & LMS Access",
+      "amountPaisa": 150000,
+      "mandatory": true,
+      "termApplicable": true,
+      "active": true
+    },
+    {
+      "id": "FH-TRN",
+      "code": "TRN-SHU",
+      "title": "Campus Shuttle Pass (Optional)",
+      "amountPaisa": 300000,
+      "mandatory": false,
+      "termApplicable": true,
+      "active": true
+    }
+  ],
+  "feeAccounts": [
+    {
+      "id": "FA-001",
+      "studentId": "USR-STU-001",
+      "termId": "TERM-2026-FALL",
+      "totalAssessedPaisa": 4050000,
+      "scholarshipDiscountPaisa": 800000,
+      "totalClearedPaisa": 3250000,
+      "balancePaisa": 0,
+      "clearanceStatus": "Cleared",
+      "updatedAt": "2026-09-15T10:00:00.000Z"
+    },
+    {
+      "id": "FA-002",
+      "studentId": "USR-STU-002",
+      "termId": "TERM-2026-FALL",
+      "totalAssessedPaisa": 4050000,
+      "scholarshipDiscountPaisa": 0,
+      "totalClearedPaisa": 8100000,
+      "balancePaisa": 0,
+      "clearanceStatus": "Cleared",
+      "updatedAt": "2026-12-17T04:26:13.606Z"
+    },
+    {
+      "id": "FA-003",
+      "studentId": "USR-STU-003",
+      "termId": "TERM-2026-FALL",
+      "totalAssessedPaisa": 4050000,
+      "scholarshipDiscountPaisa": 0,
+      "totalClearedPaisa": 4050000,
+      "balancePaisa": 0,
+      "clearanceStatus": "Cleared",
+      "updatedAt": "2026-12-17T04:26:15.766Z"
+    }
+  ],
+  "challans": [
+    {
+      "id": "CHL-33F45087",
+      "referenceNumber": "KIU-DEMO-CH-869757",
+      "studentId": "USR-STU-001",
+      "termId": "TERM-2026-FALL",
+      "feeLines": [
+        {
+          "headCode": "TUI-SEM",
+          "title": "Semester Tuition Fee (Undergraduate)",
+          "amountPaisa": 3200000
+        },
+        {
+          "headCode": "LAB-CS",
+          "title": "Computing & Network Lab Fee",
+          "amountPaisa": 450000
+        },
+        {
+          "headCode": "EXM-FEE",
+          "title": "Semester Examination Fee",
+          "amountPaisa": 250000
+        },
+        {
+          "headCode": "LIB-DIG",
+          "title": "Digital Library & LMS Access",
+          "amountPaisa": 150000
+        }
+      ],
+      "discountPaisa": 800000,
+      "netPayablePaisa": 3250000,
+      "dueDate": "2027-01-10",
+      "paymentState": "Issued",
+      "simulatedChannel": "Demo Challan Generator (Simulated — Not Live Bank)",
+      "issuedBy": "USR-STU-001",
+      "createdAt": "2026-12-17T04:45:15.054Z",
+      "updatedAt": "2026-12-17T04:45:15.054Z"
+    },
+    {
+      "id": "CHL-AAA89938",
+      "referenceNumber": "KIU-DEMO-CH-370899",
+      "studentId": "USR-STU-001",
+      "termId": "TERM-2026-FALL",
+      "feeLines": [
+        {
+          "headCode": "TUI-SEM",
+          "title": "Semester Tuition Fee (Undergraduate)",
+          "amountPaisa": 3200000
+        },
+        {
+          "headCode": "LAB-CS",
+          "title": "Computing & Network Lab Fee",
+          "amountPaisa": 450000
+        },
+        {
+          "headCode": "EXM-FEE",
+          "title": "Semester Examination Fee",
+          "amountPaisa": 250000
+        },
+        {
+          "headCode": "LIB-DIG",
+          "title": "Digital Library & LMS Access",
+          "amountPaisa": 150000
+        }
+      ],
+      "discountPaisa": 800000,
+      "netPayablePaisa": 3250000,
+      "dueDate": "2027-01-10",
+      "paymentState": "Issued",
+      "simulatedChannel": "Demo Challan Generator (Simulated — Not Live Bank)",
+      "issuedBy": "USR-STU-001",
+      "idempotencyKey": "smoke-dup-1",
+      "createdAt": "2026-12-17T04:40:58.250Z",
+      "updatedAt": "2026-12-17T04:40:58.250Z"
+    },
+    {
+      "id": "CHL-736814DE",
+      "referenceNumber": "KIU-DEMO-CH-545881",
+      "studentId": "USR-STU-002",
+      "termId": "TERM-2026-FALL",
+      "feeLines": [
+        {
+          "headCode": "TUI-SEM",
+          "title": "Semester Tuition Fee (Undergraduate)",
+          "amountPaisa": 3200000
+        },
+        {
+          "headCode": "LAB-CS",
+          "title": "Computing & Network Lab Fee",
+          "amountPaisa": 450000
+        },
+        {
+          "headCode": "EXM-FEE",
+          "title": "Semester Examination Fee",
+          "amountPaisa": 250000
+        },
+        {
+          "headCode": "LIB-DIG",
+          "title": "Digital Library & LMS Access",
+          "amountPaisa": 150000
+        }
+      ],
+      "discountPaisa": 0,
+      "netPayablePaisa": 4050000,
+      "dueDate": "2027-01-10",
+      "paymentState": "Issued",
+      "simulatedChannel": "Demo Challan Generator (Simulated — Not Live Bank)",
+      "issuedBy": "USR-REG-001",
+      "createdAt": "2026-12-17T04:26:45.036Z",
+      "updatedAt": "2026-12-17T04:26:45.036Z"
+    },
+    {
+      "id": "CHL-164F8E7E",
+      "referenceNumber": "KIU-DEMO-CH-381336",
+      "studentId": "USR-STU-002",
+      "termId": "TERM-2026-FALL",
+      "feeLines": [
+        {
+          "headCode": "TUI-SEM",
+          "title": "Semester Tuition Fee (Undergraduate)",
+          "amountPaisa": 3200000
+        },
+        {
+          "headCode": "LAB-CS",
+          "title": "Computing & Network Lab Fee",
+          "amountPaisa": 450000
+        },
+        {
+          "headCode": "EXM-FEE",
+          "title": "Semester Examination Fee",
+          "amountPaisa": 250000
+        },
+        {
+          "headCode": "LIB-DIG",
+          "title": "Digital Library & LMS Access",
+          "amountPaisa": 150000
+        }
+      ],
+      "discountPaisa": 0,
+      "netPayablePaisa": 4050000,
+      "dueDate": "2027-01-10",
+      "paymentState": "Issued",
+      "simulatedChannel": "Demo Challan Generator (Simulated — Not Live Bank)",
+      "issuedBy": "USR-FIN-001",
+      "createdAt": "2026-12-17T04:26:26.546Z",
+      "updatedAt": "2026-12-17T04:26:26.546Z"
+    },
+    {
+      "id": "CHL-EECE082B",
+      "referenceNumber": "KIU-DEMO-CH-922904",
+      "studentId": "USR-STU-002",
+      "termId": "TERM-2026-FALL",
+      "feeLines": [
+        {
+          "headCode": "TUI-SEM",
+          "title": "Semester Tuition Fee (Undergraduate)",
+          "amountPaisa": 3200000
+        },
+        {
+          "headCode": "LAB-CS",
+          "title": "Computing & Network Lab Fee",
+          "amountPaisa": 450000
+        },
+        {
+          "headCode": "EXM-FEE",
+          "title": "Semester Examination Fee",
+          "amountPaisa": 250000
+        },
+        {
+          "headCode": "LIB-DIG",
+          "title": "Digital Library & LMS Access",
+          "amountPaisa": 150000
+        }
+      ],
+      "discountPaisa": 0,
+      "netPayablePaisa": 4050000,
+      "dueDate": "2027-01-10",
+      "paymentState": "Issued",
+      "simulatedChannel": "Demo Challan Generator (Simulated — Not Live Bank)",
+      "issuedBy": "USR-FIN-001",
+      "createdAt": "2026-12-17T04:26:23.555Z",
+      "updatedAt": "2026-12-17T04:26:23.555Z"
+    },
+    {
+      "id": "CHL-DDD6EC34",
+      "referenceNumber": "KIU-DEMO-CH-325730",
+      "studentId": "USR-STU-002",
+      "termId": "TERM-2026-FALL",
+      "feeLines": [
+        {
+          "headCode": "TUI-SEM",
+          "title": "Semester Tuition Fee (Undergraduate)",
+          "amountPaisa": 3200000
+        },
+        {
+          "headCode": "LAB-CS",
+          "title": "Computing & Network Lab Fee",
+          "amountPaisa": 450000
+        },
+        {
+          "headCode": "EXM-FEE",
+          "title": "Semester Examination Fee",
+          "amountPaisa": 250000
+        },
+        {
+          "headCode": "LIB-DIG",
+          "title": "Digital Library & LMS Access",
+          "amountPaisa": 150000
+        }
+      ],
+      "discountPaisa": 0,
+      "netPayablePaisa": 4050000,
+      "dueDate": "2027-01-10",
+      "paymentState": "Cleared",
+      "simulatedChannel": "Demo Challan Generator (Simulated — Not Live Bank)",
+      "issuedBy": "USR-FIN-001",
+      "createdAt": "2026-12-17T04:25:57.606Z",
+      "updatedAt": "2026-12-17T04:26:08.482Z",
+      "reconciliationRef": "REC-3DDEBDC5"
+    },
+    {
+      "id": "CHL-605E3FD1",
+      "referenceNumber": "KIU-DEMO-CH-195783",
+      "studentId": "USR-STU-002",
+      "termId": "TERM-2026-FALL",
+      "feeLines": [
+        {
+          "headCode": "TUI-SEM",
+          "title": "Semester Tuition Fee (Undergraduate)",
+          "amountPaisa": 3200000
+        },
+        {
+          "headCode": "LAB-CS",
+          "title": "Computing & Network Lab Fee",
+          "amountPaisa": 450000
+        },
+        {
+          "headCode": "EXM-FEE",
+          "title": "Semester Examination Fee",
+          "amountPaisa": 250000
+        },
+        {
+          "headCode": "LIB-DIG",
+          "title": "Digital Library & LMS Access",
+          "amountPaisa": 150000
+        }
+      ],
+      "discountPaisa": 0,
+      "netPayablePaisa": 4050000,
+      "dueDate": "2027-01-10",
+      "paymentState": "Cleared",
+      "simulatedChannel": "Demo Challan Generator (Simulated — Not Live Bank)",
+      "issuedBy": "USR-FIN-001",
+      "createdAt": "2026-12-17T04:25:52.568Z",
+      "updatedAt": "2026-12-17T04:26:13.606Z",
+      "reconciliationRef": "REC-258BB65D"
+    },
+    {
+      "id": "CHL-2026-001",
+      "referenceNumber": "KIU-DEMO-CH-2026-001",
+      "studentId": "USR-STU-001",
+      "termId": "TERM-2026-FALL",
+      "feeLines": [
+        {
+          "headCode": "TUI-SEM",
+          "title": "Semester Tuition Fee (Undergraduate)",
+          "amountPaisa": 3200000
+        },
+        {
+          "headCode": "LAB-CS",
+          "title": "Computing & Network Lab Fee",
+          "amountPaisa": 450000
+        },
+        {
+          "headCode": "EXM-FEE",
+          "title": "Semester Examination Fee",
+          "amountPaisa": 250000
+        },
+        {
+          "headCode": "LIB-DIG",
+          "title": "Digital Library & LMS Access",
+          "amountPaisa": 150000
+        }
+      ],
+      "discountPaisa": 800000,
+      "netPayablePaisa": 3250000,
+      "dueDate": "2026-09-25",
+      "paymentState": "Cleared",
+      "simulatedChannel": "Demo Bank Voucher (Simulated)",
+      "simulatedPaymentRef": "SIM-BNK-771204",
+      "reconciliationRef": "REC-2026-001",
+      "issuedBy": "USR-FIN-001",
+      "createdAt": "2026-09-05T09:00:00.000Z",
+      "updatedAt": "2026-09-15T10:00:00.000Z"
+    },
+    {
+      "id": "CHL-2026-002",
+      "referenceNumber": "KIU-DEMO-CH-2026-002",
+      "studentId": "USR-STU-003",
+      "termId": "TERM-2026-FALL",
+      "feeLines": [
+        {
+          "headCode": "TUI-SEM",
+          "title": "Semester Tuition Fee (Undergraduate)",
+          "amountPaisa": 3200000
+        },
+        {
+          "headCode": "LAB-CS",
+          "title": "Computing & Network Lab Fee",
+          "amountPaisa": 450000
+        },
+        {
+          "headCode": "EXM-FEE",
+          "title": "Semester Examination Fee",
+          "amountPaisa": 250000
+        },
+        {
+          "headCode": "LIB-DIG",
+          "title": "Digital Library & LMS Access",
+          "amountPaisa": 150000
+        }
+      ],
+      "discountPaisa": 0,
+      "netPayablePaisa": 4050000,
+      "dueDate": "2026-12-28",
+      "paymentState": "Cleared",
+      "simulatedChannel": "1Link Demo Gateway (Simulated)",
+      "simulatedPaymentRef": "SIM-1LINK-99301",
+      "issuedBy": "USR-FIN-001",
+      "createdAt": "2026-12-01T09:00:00.000Z",
+      "updatedAt": "2026-12-17T04:26:15.766Z",
+      "reconciliationRef": "REC-327BAEFD"
+    }
+  ],
+  "reconciliationRecords": [
+    {
+      "id": "REC-327BAEFD",
+      "challanId": "CHL-2026-002",
+      "challanReference": "KIU-DEMO-CH-2026-002",
+      "studentId": "USR-STU-003",
+      "reportedAmountPaisa": 4050000,
+      "expectedAmountPaisa": 4050000,
+      "status": "Matched",
+      "reconciledBy": "USR-FIN-001",
+      "reconciledAt": "2026-12-17T04:26:15.766Z"
+    },
+    {
+      "id": "REC-258BB65D",
+      "challanId": "CHL-605E3FD1",
+      "challanReference": "KIU-DEMO-CH-195783",
+      "studentId": "USR-STU-002",
+      "reportedAmountPaisa": 4050000,
+      "expectedAmountPaisa": 4050000,
+      "status": "Matched",
+      "reconciledBy": "USR-FIN-001",
+      "reconciledAt": "2026-12-17T04:26:13.606Z"
+    },
+    {
+      "id": "REC-3DDEBDC5",
+      "challanId": "CHL-DDD6EC34",
+      "challanReference": "KIU-DEMO-CH-325730",
+      "studentId": "USR-STU-002",
+      "reportedAmountPaisa": 4050000,
+      "expectedAmountPaisa": 4050000,
+      "status": "Matched",
+      "reconciledBy": "USR-FIN-001",
+      "reconciledAt": "2026-12-17T04:26:08.482Z"
+    },
+    {
+      "id": "REC-2026-001",
+      "challanId": "CHL-2026-001",
+      "challanReference": "KIU-DEMO-CH-2026-001",
+      "studentId": "USR-STU-001",
+      "reportedAmountPaisa": 3250000,
+      "expectedAmountPaisa": 3250000,
+      "status": "Matched",
+      "reconciledBy": "USR-FIN-001",
+      "reconciledAt": "2026-09-15T10:00:00.000Z"
+    }
+  ],
+  "transcriptRequests": [],
+  "qecSurveys": [
+    {
+      "id": "QEC-SUR-001",
+      "termId": "TERM-2026-FALL",
+      "offeringId": "OFF-CS301-FA26",
+      "title": "Mid-Semester Course & Bandwidth Accessibility Evaluation (CS-301)",
+      "status": "Active",
+      "responseCount": 38,
+      "avgRatingOutOf5": 4.5,
+      "summaryComment": "Low-bandwidth lecture downloads and offline drafts rated highly by Hunza/Skardu students.",
+      "createdBy": "USR-QEC-001"
+    },
+    {
+      "id": "QEC-SUR-002",
+      "termId": "TERM-2026-FALL",
+      "offeringId": "OFF-CS305-FA26",
+      "title": "Course Delivery & Lab Infrastructure Survey (CS-305)",
+      "status": "Active",
+      "responseCount": 41,
+      "avgRatingOutOf5": 4.3,
+      "summaryComment": "Students requested additional lab hours prior to finals.",
+      "createdBy": "USR-QEC-001"
+    }
+  ],
+  "cloPloMappings": [
+    {
+      "id": "MAP-001",
+      "programId": "PRG-BSCS",
+      "courseId": "CRS-CS301",
+      "cloCode": "CLO-1",
+      "ploCode": "PLO-2 (Problem Analysis)",
+      "targetAttainmentPct": 75,
+      "measuredAttainmentPct": 82,
+      "evidenceTitle": "Assignment 1 Protocol Specifications & Quiz Scores",
+      "evidenceRef": "EVD-CS301-2026-01",
+      "verifiedByQec": true
+    },
+    {
+      "id": "MAP-002",
+      "programId": "PRG-BSCS",
+      "courseId": "CRS-CS305",
+      "cloCode": "CLO-2",
+      "ploCode": "PLO-4 (Design/Development)",
+      "targetAttainmentPct": 75,
+      "measuredAttainmentPct": 79,
+      "evidenceTitle": "Lab 2 Integer Paisa Ledger Implementation",
+      "evidenceRef": "EVD-CS305-2026-02",
+      "verifiedByQec": true
+    },
+    {
+      "id": "MAP-003",
+      "programId": "PRG-BSSE",
+      "courseId": "CRS-SE302",
+      "cloCode": "CLO-1",
+      "ploCode": "PLO-5 (Modern Tool Usage & Security)",
+      "targetAttainmentPct": 80,
+      "measuredAttainmentPct": 74,
+      "evidenceTitle": "RBAC Negative Authorization Matrix",
+      "evidenceRef": "EVD-SE302-2026-01",
+      "verifiedByQec": false
+    }
+  ],
+  "programReviews": [
+    {
+      "id": "PRV-001",
+      "programId": "PRG-BSCS",
+      "departmentId": "DEPT-CS",
+      "reviewCycle": "SAR Cycle 2026-27",
+      "findingTitle": "Low-bandwidth LMS access in remote valleys",
+      "actionPlan": "Deploy PWA offline draft caching and <20MB lecture audio/slide packs across all CS offerings.",
+      "ownerRole": "HOD Computer Science",
+      "dueDate": "2027-02-15",
+      "status": "In Progress"
+    },
+    {
+      "id": "PRV-002",
+      "programId": "PRG-BSSE",
+      "departmentId": "DEPT-SE",
+      "reviewCycle": "SAR Cycle 2026-27",
+      "findingTitle": "CLO-1 attainment 6% below 80% target",
+      "actionPlan": "Add guided RBAC test lab in Week 4 and reassess prior to finals.",
+      "ownerRole": "Program Coordinator SE",
+      "dueDate": "2027-01-20",
+      "status": "Planned"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "TKT-001",
+      "ticketNumber": "KIU-TKT-2026-104",
+      "requesterId": "USR-STU-001",
+      "category": "Connectivity / Sync",
+      "priority": "High",
+      "queue": "LMS Technical Support",
+      "subject": "Verify offline draft sync behavior on slow 3G in Danyor",
+      "description": "Draft saved locally during power outage; need confirmation that receipt RCPT-2026-88412 was stored on server.",
+      "status": "In progress",
+      "assigneeId": "USR-IT-001",
+      "slaTargetHours": 24,
+      "slaBreached": false,
+      "comments": [
+        {
+          "id": "CMT-001",
+          "authorId": "USR-IT-001",
+          "authorLabel": "Bilal Karim — IT Desk (Demo)",
+          "isInternal": false,
+          "body": "Server receipt RCPT-2026-88412 is verified in the submission log. Please test the online sync indicator after reconnecting.",
+          "createdAt": "2026-12-14T13:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-14T11:30:00.000Z",
+      "updatedAt": "2026-12-14T13:00:00.000Z"
+    },
+    {
+      "id": "TKT-002",
+      "ticketNumber": "KIU-TKT-2026-105",
+      "requesterId": "USR-STU-002",
+      "category": "Account Recovery",
+      "priority": "Medium",
+      "queue": "Identity & Access",
+      "subject": "Single-use activation link expired before first login (Hunza Campus)",
+      "description": "Requested replacement single-use onboarding token instead of shared default password.",
+      "status": "Triaged",
+      "slaTargetHours": 12,
+      "slaBreached": false,
+      "comments": [],
+      "createdAt": "2026-12-15T07:45:00.000Z",
+      "updatedAt": "2026-12-15T08:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "NOT-0AE7D698",
+      "recipientId": "USR-STU-001",
+      "channel": "In-App",
+      "title": "Demo Fee Challan Issued",
+      "message": "Challan KIU-DEMO-CH-869757 generated (simulated demo workflow).",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:45:15.054Z"
+    },
+    {
+      "id": "NOT-AB8E18BE",
+      "recipientId": "USR-FAC-001",
+      "channel": "In-App",
+      "title": "New Assignment Submission",
+      "message": "Amina Karim (Demo) submitted Assignment 1: Offline-Resilient Sync Protocol Design (RCPT-2026-96893).",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:43:43.010Z"
+    },
+    {
+      "id": "NOT-56FAB912",
+      "recipientId": "USR-STU-001",
+      "channel": "In-App",
+      "title": "Demo Fee Challan Issued",
+      "message": "Challan KIU-DEMO-CH-370899 generated (simulated demo workflow).",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:40:58.250Z"
+    },
+    {
+      "id": "NOT-B2EC163D",
+      "recipientId": "USR-STU-002",
+      "channel": "In-App",
+      "title": "Demo Fee Challan Issued",
+      "message": "Challan KIU-DEMO-CH-545881 generated (simulated demo workflow).",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:26:45.037Z"
+    },
+    {
+      "id": "NOT-7A6B5DFD",
+      "recipientId": "USR-STU-002",
+      "channel": "In-App",
+      "title": "Demo Fee Challan Issued",
+      "message": "Challan KIU-DEMO-CH-381336 generated (simulated demo workflow).",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:26:26.546Z"
+    },
+    {
+      "id": "NOT-42015E31",
+      "recipientId": "USR-STU-002",
+      "channel": "In-App",
+      "title": "Demo Fee Challan Issued",
+      "message": "Challan KIU-DEMO-CH-922904 generated (simulated demo workflow).",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:26:23.556Z"
+    },
+    {
+      "id": "NOT-0E736EF7",
+      "recipientId": "USR-STU-003",
+      "channel": "In-App",
+      "title": "Fee Challan Cleared (Demo)",
+      "message": "Challan KIU-DEMO-CH-2026-002 reconciled in simulated ledger.",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:26:15.766Z"
+    },
+    {
+      "id": "NOT-CC38EA13",
+      "recipientId": "USR-STU-002",
+      "channel": "In-App",
+      "title": "Fee Challan Cleared (Demo)",
+      "message": "Challan KIU-DEMO-CH-195783 reconciled in simulated ledger.",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:26:13.607Z"
+    },
+    {
+      "id": "NOT-EAD562D4",
+      "recipientId": "USR-STU-002",
+      "channel": "In-App",
+      "title": "Fee Challan Cleared (Demo)",
+      "message": "Challan KIU-DEMO-CH-325730 reconciled in simulated ledger.",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:26:08.482Z"
+    },
+    {
+      "id": "NOT-6EFC4E02",
+      "recipientId": "USR-STU-002",
+      "channel": "In-App",
+      "title": "Demo Fee Challan Issued",
+      "message": "Challan KIU-DEMO-CH-325730 generated (simulated demo workflow).",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:25:57.606Z"
+    },
+    {
+      "id": "NOT-677C6564",
+      "recipientId": "USR-STU-002",
+      "channel": "In-App",
+      "title": "Demo Fee Challan Issued",
+      "message": "Challan KIU-DEMO-CH-195783 generated (simulated demo workflow).",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-17T04:25:52.569Z"
+    },
+    {
+      "id": "NOT-001",
+      "recipientId": "USR-STU-001",
+      "channel": "In-App",
+      "title": "Spring 2026 Result Published",
+      "message": "CS-201 Data Structures official result published by Controller of Examinations.",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-06-18T15:05:00.000Z"
+    },
+    {
+      "id": "NOT-002",
+      "recipientId": "USR-STU-001",
+      "channel": "In-App",
+      "title": "Fall 2026 Exam Schedule Posted",
+      "message": "Final examination dates for CS-301, CS-305, and SE-302 are available.",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-10T09:00:00.000Z"
+    },
+    {
+      "id": "NOT-003",
+      "recipientId": "USR-HOD-001",
+      "channel": "In-App",
+      "title": "Gradebook & Attendance Queues Pending",
+      "message": "1 attendance correction request (CS-301) and 1 submitted grade sheet (CS-305) await department review.",
+      "deliveryState": "Delivered",
+      "createdAt": "2026-12-13T17:05:00.000Z"
+    }
+  ],
+  "auditEvents": [
+    {
+      "id": "AUD-D61E8AEC",
+      "actorId": "USR-FAC-001",
+      "actorRole": "FACULTY",
+      "action": "COURSE_MODULE_ADDED",
+      "resourceType": "CourseOffering",
+      "resourceId": "OFF-CS301-FA26",
+      "timestamp": "2026-12-17T04:46:24.078Z",
+      "reason": "Added week 4 module",
+      "requestId": "req-162b1bc7",
+      "beforeSummary": "3 modules",
+      "afterSummary": "4 modules"
+    },
+    {
+      "id": "AUD-84DCAB5C",
+      "actorId": "USR-STU-001",
+      "actorRole": "STUDENT",
+      "action": "CHALLAN_ISSUED_DUPLICATE_OVERRIDE",
+      "resourceType": "Challan",
+      "resourceId": "CHL-33F45087",
+      "timestamp": "2026-12-17T04:45:15.054Z",
+      "reason": "Server-calculated supplementary demo fee challan issued with explicit duplicate confirmation",
+      "requestId": "req-024aecbf",
+      "beforeSummary": "existingOpen=KIU-DEMO-CH-370899",
+      "afterSummary": "ref=KIU-DEMO-CH-869757, netPaisa=3250000"
+    },
+    {
+      "id": "AUD-3FB59AF1",
+      "actorId": "USR-STU-001",
+      "actorRole": "STUDENT",
+      "action": "ASSIGNMENT_SUBMITTED",
+      "resourceType": "Submission",
+      "resourceId": "SUB-4EA91AAF",
+      "timestamp": "2026-12-17T04:43:43.011Z",
+      "reason": "Submitted attempt #1",
+      "requestId": "req-3cb459cf",
+      "beforeSummary": "none",
+      "afterSummary": "status=Submitted, receipt=RCPT-2026-96893"
+    },
+    {
+      "id": "AUD-F0EE515E",
+      "actorId": "USR-STU-001",
+      "actorRole": "STUDENT",
+      "action": "CHALLAN_ISSUED_DEMO",
+      "resourceType": "Challan",
+      "resourceId": "CHL-AAA89938",
+      "timestamp": "2026-12-17T04:40:58.250Z",
+      "reason": "Server-calculated demo fee challan issued",
+      "requestId": "req-e7ee14f1",
+      "beforeSummary": "none",
+      "afterSummary": "ref=KIU-DEMO-CH-370899, netPaisa=3250000"
+    },
+    {
+      "id": "AUD-0433546D",
+      "actorId": "USR-REG-001",
+      "actorRole": "REGISTRAR",
+      "action": "CHALLAN_ISSUED_DEMO",
+      "resourceType": "Challan",
+      "resourceId": "CHL-736814DE",
+      "timestamp": "2026-12-17T04:26:45.037Z",
+      "reason": "Server-calculated demo fee challan issued",
+      "requestId": "req-bedabd9b",
+      "beforeSummary": "none",
+      "afterSummary": "ref=KIU-DEMO-CH-545881, netPaisa=4050000"
+    },
+    {
+      "id": "AUD-3725D3C8",
+      "actorId": "USR-FIN-001",
+      "actorRole": "FINANCE",
+      "action": "CHALLAN_ISSUED_DEMO",
+      "resourceType": "Challan",
+      "resourceId": "CHL-164F8E7E",
+      "timestamp": "2026-12-17T04:26:26.546Z",
+      "reason": "Server-calculated demo fee challan issued",
+      "requestId": "req-1292e18f",
+      "beforeSummary": "none",
+      "afterSummary": "ref=KIU-DEMO-CH-381336, netPaisa=4050000"
+    },
+    {
+      "id": "AUD-790F1F68",
+      "actorId": "USR-FIN-001",
+      "actorRole": "FINANCE",
+      "action": "CHALLAN_ISSUED_DEMO",
+      "resourceType": "Challan",
+      "resourceId": "CHL-EECE082B",
+      "timestamp": "2026-12-17T04:26:23.556Z",
+      "reason": "Server-calculated demo fee challan issued",
+      "requestId": "req-93e52d30",
+      "beforeSummary": "none",
+      "afterSummary": "ref=KIU-DEMO-CH-922904, netPaisa=4050000"
+    },
+    {
+      "id": "AUD-63FFAE69",
+      "actorId": "USR-FIN-001",
+      "actorRole": "FINANCE",
+      "action": "CHALLAN_RECONCILED_CLEARED",
+      "resourceType": "Challan",
+      "resourceId": "CHL-2026-002",
+      "timestamp": "2026-12-17T04:26:15.766Z",
+      "reason": "Simulated demo bank voucher matched and cleared.",
+      "requestId": "req-7b577d5b",
+      "beforeSummary": "paymentState=Payment reported",
+      "afterSummary": "paymentState=Cleared, rec=REC-327BAEFD"
+    },
+    {
+      "id": "AUD-BBD54D1F",
+      "actorId": "USR-FIN-001",
+      "actorRole": "FINANCE",
+      "action": "CHALLAN_RECONCILED_CLEARED",
+      "resourceType": "Challan",
+      "resourceId": "CHL-605E3FD1",
+      "timestamp": "2026-12-17T04:26:13.607Z",
+      "reason": "Simulated demo bank voucher matched and cleared.",
+      "requestId": "req-48a17682",
+      "beforeSummary": "paymentState=Issued",
+      "afterSummary": "paymentState=Cleared, rec=REC-258BB65D"
+    },
+    {
+      "id": "AUD-60B2177A",
+      "actorId": "USR-FIN-001",
+      "actorRole": "FINANCE",
+      "action": "CHALLAN_RECONCILED_CLEARED",
+      "resourceType": "Challan",
+      "resourceId": "CHL-DDD6EC34",
+      "timestamp": "2026-12-17T04:26:08.482Z",
+      "reason": "Simulated demo bank voucher matched and cleared.",
+      "requestId": "req-3cf35bfe",
+      "beforeSummary": "paymentState=Issued",
+      "afterSummary": "paymentState=Cleared, rec=REC-3DDEBDC5"
+    },
+    {
+      "id": "AUD-B602C129",
+      "actorId": "USR-FIN-001",
+      "actorRole": "FINANCE",
+      "action": "CHALLAN_ISSUED_DEMO",
+      "resourceType": "Challan",
+      "resourceId": "CHL-DDD6EC34",
+      "timestamp": "2026-12-17T04:25:57.606Z",
+      "reason": "Server-calculated demo fee challan issued",
+      "requestId": "req-b646256b",
+      "beforeSummary": "none",
+      "afterSummary": "ref=KIU-DEMO-CH-325730, netPaisa=4050000"
+    },
+    {
+      "id": "AUD-51133107",
+      "actorId": "USR-FIN-001",
+      "actorRole": "FINANCE",
+      "action": "CHALLAN_ISSUED_DEMO",
+      "resourceType": "Challan",
+      "resourceId": "CHL-605E3FD1",
+      "timestamp": "2026-12-17T04:25:52.569Z",
+      "reason": "Server-calculated demo fee challan issued",
+      "requestId": "req-47ca6d5c",
+      "beforeSummary": "none",
+      "afterSummary": "ref=KIU-DEMO-CH-195783, netPaisa=4050000"
+    },
+    {
+      "id": "AUD-001",
+      "actorId": "USR-CTRL-001",
+      "actorRole": "CONTROLLER",
+      "action": "RESULT_PUBLISHED",
+      "resourceType": "GradeSheet",
+      "resourceId": "GS-CS201-SP26",
+      "timestamp": "2026-06-18T15:00:00.000Z",
+      "reason": "Official Spring 2026 result publication after Controller validation",
+      "requestId": "req-seed-001",
+      "beforeSummary": "state=Approved, 2 records Unpublished",
+      "afterSummary": "state=Published, 2 records Published"
+    },
+    {
+      "id": "AUD-002",
+      "actorId": "USR-FIN-001",
+      "actorRole": "FINANCE",
+      "action": "PAYMENT_RECONCILED_SIMULATED",
+      "resourceType": "Challan",
+      "resourceId": "CHL-2026-001",
+      "timestamp": "2026-09-15T10:00:00.000Z",
+      "reason": "Matched simulated bank voucher SIM-BNK-771204",
+      "requestId": "req-seed-002",
+      "beforeSummary": "paymentState=Payment reported",
+      "afterSummary": "paymentState=Cleared, clearanceStatus=Cleared"
+    }
+  ],
+  "domainEvents": [
+    {
+      "id": "EVT-37F62023",
+      "eventType": "FeeChallanIssued",
+      "resourceId": "CHL-33F45087",
+      "emittedAt": "2026-12-17T04:45:15.054Z",
+      "consumersNotified": [
+        "StudentPortal",
+        "FinanceLedger"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-A32FB113",
+      "eventType": "AssignmentSubmitted",
+      "resourceId": "SUB-4EA91AAF",
+      "emittedAt": "2026-12-17T04:43:43.011Z",
+      "consumersNotified": [
+        "FacultyGradingQueue",
+        "StudentReceipt",
+        "AuditLog"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-E37B1775",
+      "eventType": "FeeChallanIssued",
+      "resourceId": "CHL-AAA89938",
+      "emittedAt": "2026-12-17T04:40:58.250Z",
+      "consumersNotified": [
+        "StudentPortal",
+        "FinanceLedger"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-8272EB1D",
+      "eventType": "FeeChallanIssued",
+      "resourceId": "CHL-736814DE",
+      "emittedAt": "2026-12-17T04:26:45.037Z",
+      "consumersNotified": [
+        "StudentPortal",
+        "FinanceLedger"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-D2A5D1D2",
+      "eventType": "FeeChallanIssued",
+      "resourceId": "CHL-164F8E7E",
+      "emittedAt": "2026-12-17T04:26:26.546Z",
+      "consumersNotified": [
+        "StudentPortal",
+        "FinanceLedger"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-11C048BC",
+      "eventType": "FeeChallanIssued",
+      "resourceId": "CHL-EECE082B",
+      "emittedAt": "2026-12-17T04:26:23.556Z",
+      "consumersNotified": [
+        "StudentPortal",
+        "FinanceLedger"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-FB3793B5",
+      "eventType": "PaymentReconciled",
+      "resourceId": "CHL-2026-002",
+      "emittedAt": "2026-12-17T04:26:15.766Z",
+      "consumersNotified": [
+        "StudentClearance",
+        "FinanceDashboard",
+        "KpiSnapshot"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-5AD50B8D",
+      "eventType": "PaymentReconciled",
+      "resourceId": "CHL-605E3FD1",
+      "emittedAt": "2026-12-17T04:26:13.607Z",
+      "consumersNotified": [
+        "StudentClearance",
+        "FinanceDashboard",
+        "KpiSnapshot"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-3EE3DABF",
+      "eventType": "PaymentReconciled",
+      "resourceId": "CHL-DDD6EC34",
+      "emittedAt": "2026-12-17T04:26:08.482Z",
+      "consumersNotified": [
+        "StudentClearance",
+        "FinanceDashboard",
+        "KpiSnapshot"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-FBA6868F",
+      "eventType": "FeeChallanIssued",
+      "resourceId": "CHL-DDD6EC34",
+      "emittedAt": "2026-12-17T04:25:57.606Z",
+      "consumersNotified": [
+        "StudentPortal",
+        "FinanceLedger"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-7C52F2FB",
+      "eventType": "FeeChallanIssued",
+      "resourceId": "CHL-605E3FD1",
+      "emittedAt": "2026-12-17T04:25:52.569Z",
+      "consumersNotified": [
+        "StudentPortal",
+        "FinanceLedger"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-001",
+      "eventType": "ResultPublished",
+      "resourceId": "GS-CS201-SP26",
+      "emittedAt": "2026-06-18T15:00:00.000Z",
+      "consumersNotified": [
+        "StudentNotification",
+        "TranscriptView",
+        "AuditLog"
+      ],
+      "status": "Processed"
+    },
+    {
+      "id": "EVT-002",
+      "eventType": "PaymentReconciled",
+      "resourceId": "CHL-2026-001",
+      "emittedAt": "2026-09-15T10:00:00.000Z",
+      "consumersNotified": [
+        "StudentClearance",
+        "FinanceDashboard",
+        "KpiSnapshot"
+      ],
+      "status": "Processed"
+    }
+  ],
+  "idempotencyKeys": {
+    "idem-USR-STU-001-ASN-001-1797482614629": {
+      "endpoint": "POST /assignments/ASN-001/submissions",
+      "response": {
+        "submission": {
+          "id": "SUB-4EA91AAF",
+          "assignmentId": "ASN-001",
+          "offeringId": "OFF-CS301-FA26",
+          "studentId": "USR-STU-001",
+          "attemptNumber": 1,
+          "textResponse": "ojl lj",
+          "fileName": "solution_draft.pdf",
+          "fileType": ".pdf",
+          "fileSizeKb": 240,
+          "submittedAt": "2026-12-17T04:43:43.010Z",
+          "receiptId": "RCPT-2026-96893",
+          "status": "Submitted"
+        },
+        "receiptId": "RCPT-2026-96893",
+        "serverTimestamp": "2026-12-17T04:43:43.010Z"
+      },
+      "createdAt": "2026-12-17T04:43:43.010Z"
+    }
+  }
+}

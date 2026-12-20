@@ -1,0 +1,76 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Unique immutable identity record for KIU students and staff.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64 },
+        "authUid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "status": { "type": "string", "enum": ["ACTIVE", "SUSPENDED", "PENDING_ACTIVATION"] }
+      },
+      "required": ["id", "authUid", "email", "displayName", "status"]
+    },
+    "RoleAssignment": {
+      "title": "RoleAssignment",
+      "description": "Scoped RBAC/ABAC role assignment bound to campus/faculty/department.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64 },
+        "userId": { "type": "string", "maxLength": 64 },
+        "role": { "type": "string", "enum": ["STUDENT", "FACULTY", "HOD", "DEAN", "CONTROLLER", "QEC", "FINANCE", "REGISTRAR", "IT_SUPPORT", "SYSTEM_ADMIN", "VC"] },
+        "campusId": { "type": "string", "maxLength": 64 },
+        "departmentId": { "type": "string", "maxLength": 64 },
+        "active": { "type": "boolean" }
+      },
+      "required": ["id", "userId", "role", "active"]
+    },
+    "Submission": {
+      "title": "Submission",
+      "description": "Student assignment submission with server-verified receipt.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64 },
+        "assignmentId": { "type": "string", "maxLength": 64 },
+        "offeringId": { "type": "string", "maxLength": 64 },
+        "studentId": { "type": "string", "maxLength": 64 },
+        "receiptId": { "type": "string", "maxLength": 64 },
+        "status": { "type": "string", "enum": ["Draft", "Uploading", "Submitted", "Late", "Graded", "Feedback released"] }
+      },
+      "required": ["id", "assignmentId", "offeringId", "studentId", "receiptId", "status"]
+    },
+    "GradeSheet": {
+      "title": "GradeSheet",
+      "description": "Controlled gradebook approval state machine.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64 },
+        "offeringId": { "type": "string", "maxLength": 64 },
+        "state": { "type": "string", "enum": ["Draft", "Submitted", "Department reviewed", "Exam validated", "Approved", "Published", "Amended"] }
+      },
+      "required": ["id", "offeringId", "state"]
+    },
+    "Challan": {
+      "title": "Challan",
+      "description": "Simulated demo fee challan stored in integer paisa.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64 },
+        "referenceNumber": { "type": "string", "maxLength": 64 },
+        "studentId": { "type": "string", "maxLength": 64 },
+        "netPayablePaisa": { "type": "integer", "minimum": 0 },
+        "paymentState": { "type": "string", "enum": ["Draft", "Issued", "Awaiting payment", "Payment reported", "Reconciled", "Cleared", "Exception", "Refunded"] }
+      },
+      "required": ["id", "referenceNumber", "studentId", "netPayablePaisa", "paymentState"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": { "schema": "User", "description": "User identity directory" },
+    "/roleAssignments/{assignmentId}": { "schema": "RoleAssignment", "description": "RBAC/ABAC assignments" },
+    "/submissions/{submissionId}": { "schema": "Submission", "description": "Assignment submissions" },
+    "/gradeSheets/{sheetId}": { "schema": "GradeSheet", "description": "Controlled grade sheets" },
+    "/challans/{challanId}": { "schema": "Challan", "description": "Demo fee challans" }
+  }
+}

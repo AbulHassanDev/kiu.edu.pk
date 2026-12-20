@@ -1,0 +1,67 @@
+# Karakoram International University (KIU) — Unified Digital Campus
+# Official public gateway: https://kiu.edu.pk
+
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Allow: /sitemap.xml
+Disallow: /lms/
+Disallow: /erp/
+Disallow: /admin/
+Disallow: /student/
+Disallow: /faculty/
+Disallow: /academic-leadership/
+Disallow: /examinations/
+Disallow: /qec/
+Disallow: /finance/
+Disallow: /support-admin/
+Disallow: /executive/
+Disallow: /api/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /lms/
+Disallow: /erp/
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /lms/
+Disallow: /erp/
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: GPTBot
+Allow: /
+Allow: /llms.txt
+Disallow: /lms/
+Disallow: /erp/
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /llms.txt
+Disallow: /lms/
+Disallow: /erp/
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /llms.txt
+Disallow: /lms/
+Disallow: /erp/
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+Disallow: /lms/
+Disallow: /erp/
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://kiu.edu.pk/sitemap.xml

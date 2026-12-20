@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+
+  --color-kiu-navy: #16324F;
+  --color-kiu-blue: #256D85;
+  --color-kiu-gold: #D5A441;
+  --color-kiu-canvas: #F5F7FA;
+  --color-kiu-surface: #FFFFFF;
+  --color-kiu-text: #172B3A;
+  --color-kiu-muted: #475569;
+  --color-kiu-success: #14724E;
+  --color-kiu-warning: #92400E;
+  --color-kiu-error: #C0392B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    color: #172B3A;
+    background-color: #F5F7FA;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  /* WCAG 2.2 AA keyboard focus indicator */
+  :focus-visible {
+    outline: 2px solid #256D85;
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Fluid section heading scale */
+.heading-section {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.6vw, 2.125rem);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+.heading-hero {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 3.45rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+/* Accessible FAQ accordion chevron */
+details.kiu-faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.kiu-faq-item[open] .kiu-faq-chevron {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.low-data-mode *, .low-data-mode *::before, .low-data-mode *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  *,
+  *::before,
+  *::after {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #172B3A !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  .print\:hidden,
+  .no-print {
+    display: none !important;
+  }
+
+  /* When printing a Fee Challan Voucher, isolate ONLY the body-level print portal */
+  body.kiu-printing-voucher > *:not(#kiu-voucher-print-portal) {
+    display: none !important;
+  }
+
+  body.kiu-printing-voucher #kiu-voucher-print-portal {
+    display: block !important;
+    position: static !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #FFFFFF !important;
+  }
+
+  .kiu-voucher-sheet,
+  .kiu-voucher-copy,
+  .kiu-voucher-no-break {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+}

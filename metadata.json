@@ -1,0 +1,8 @@
+{
+  "name": "KIU Unified Digital Campus",
+  "description": "Enterprise LMS, Student Portal, and University Management Platform MVP for Karakoram International University (KIU) — Gilgit-Baltistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,71 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Defense-in-depth Firestore Security Rules for KIU-UDC MVP
+    // Note: Primary authoritative enforcement runs in Node.js /api/v1 server handlers.
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function hasActiveRole(roleName) {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/roleAssignments/$(request.auth.uid + '_' + roleName)) &&
+        get(/databases/$(database)/documents/roleAssignments/$(request.auth.uid + '_' + roleName)).data.active == true;
+    }
+
+    match /users/{userId} {
+      allow read: if isSignedIn() && (request.auth.uid == resource.data.authUid || hasActiveRole('SYSTEM_ADMIN') || hasActiveRole('REGISTRAR'));
+      allow write: if hasActiveRole('SYSTEM_ADMIN') || hasActiveRole('REGISTRAR');
+    }
+
+    match /roleAssignments/{assignmentId} {
+      allow read: if isSignedIn() && (request.auth.uid == resource.data.userId || hasActiveRole('SYSTEM_ADMIN'));
+      allow write: if hasActiveRole('SYSTEM_ADMIN');
+    }
+
+    match /submissions/{submissionId} {
+      allow read: if isSignedIn() && (
+        request.auth.uid == resource.data.studentId ||
+        hasActiveRole('FACULTY') ||
+        hasActiveRole('HOD') ||
+        hasActiveRole('CONTROLLER')
+      );
+      allow create: if isSignedIn() &&
+        request.resource.data.studentId == request.auth.uid &&
+        request.resource.data.status in ['Submitted', 'Late'];
+      allow update: if hasActiveRole('FACULTY');
+      allow delete: if false;
+    }
+
+    match /gradeSheets/{sheetId} {
+      allow read: if hasActiveRole('FACULTY') || hasActiveRole('HOD') || hasActiveRole('DEAN') || hasActiveRole('CONTROLLER');
+      allow create, update: if hasActiveRole('FACULTY') && request.resource.data.state in ['Draft', 'Submitted'];
+      allow delete: if false;
+    }
+
+    match /results/{resultId} {
+      allow read: if isSignedIn() && (
+        (resource.data.studentId == request.auth.uid && resource.data.publicationState != 'Unpublished') ||
+        hasActiveRole('CONTROLLER')
+      );
+      allow write: if hasActiveRole('CONTROLLER');
+    }
+
+    match /challans/{challanId} {
+      allow read: if isSignedIn() && (request.auth.uid == resource.data.studentId || hasActiveRole('FINANCE'));
+      allow create, update: if hasActiveRole('FINANCE');
+      allow delete: if false;
+    }
+
+    match /auditEvents/{eventId} {
+      allow read: if hasActiveRole('SYSTEM_ADMIN') || hasActiveRole('CONTROLLER') || hasActiveRole('FINANCE') || hasActiveRole('VC');
+      allow write: if false; // Append-only via trusted server only
+    }
+
+    // Default deny for all unspecified paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

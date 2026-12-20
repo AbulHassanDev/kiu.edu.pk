@@ -1,0 +1,54 @@
+# Karakoram International University (KIU) — Unified Digital Campus
+
+> Chartered public university serving Gilgit-Baltistan, Pakistan across 4 regional campuses, 5 faculties and schools, and 28+ academic departments through a unified digital campus linking kiu.edu.pk, lms.kiu.edu.pk, and erp.kiu.edu.pk.
+
+## Institutional Identity
+- **Official Name**: Karakoram International University (KIU) — Unified Digital Campus
+- **Headquarters**: University Road, Gilgit, Gilgit-Baltistan, Pakistan
+- **Main Telephone**: +92 5811 960010
+- **General Email**: info@kiu.edu.pk
+- **Public Gateway**: https://kiu.edu.pk
+- **Learning Management System (LMS)**: https://lms.kiu.edu.pk
+- **Institutional ERP**: https://erp.kiu.edu.pk
+
+## Regional Campuses (4)
+- **Main Campus (Gilgit)**: University Road, Gilgit, Gilgit-Baltistan, Pakistan | Phone: +92 5811 960010 | Email: info@kiu.edu.pk — Central Directorate, 5 Faculties & Schools, Central Library, and Research Laboratories.
+- **KIU Hunza Campus**: Karimabad, Hunza, Gilgit-Baltistan, Pakistan | Phone: +92 5811 960010 | Email: info@kiu.edu.pk — Mountain Tourism & Hospitality, Heritage Studies, Management, and Computing Outreach.
+- **KIU Ghizer Campus**: Gahkuch, District Ghizer, Gilgit-Baltistan, Pakistan | Phone: 05814-961716-19 | Email: info.ghizer@kiu.edu.pk — Regional Undergraduate Sciences, Teacher Education, and Valley Community Engagement.
+- **KIU Diamer Campus**: Chilas, District Diamer, Gilgit-Baltistan, Pakistan | Phone: +92 5811 960010 | Email: info@kiu.edu.pk — Higher Education Access, Natural Sciences, and Professional Degree Programs.
+
+## Faculties & Schools (5)
+- **Faculty of Life Sciences** (7 Departments, 27+ PhD Faculty): Mountain agriculture, biodiversity conservation, animal sciences, food security, and allied health research.
+- **Faculty of Social Sciences** (4 Departments): Sustainable enterprise, development economics, international relations, and Himalayan mountain sociology.
+- **Faculty of Natural Sciences and Technology** (8 Departments): Applied engineering, geology, mountain hazard resilience, chemistry, physics, and mathematical modeling.
+- **Faculty of Arts and Humanities** (10 Departments): Educational development, linguistics, media studies, behavioral sciences, and preservation of regional languages.
+- **School of Computing and Emerging Technologies** (6 Departments): Computer science, artificial intelligence, software engineering, and resilient digital infrastructure.
+
+## Academic Departments (28)
+- **Life Sciences**: Agriculture & Food Technology (10 programs), Animal Sciences (6), Environmental Sciences (5), Plant Science (4), Forestry, Range & Wildlife Management (2), Allied Health Sciences (1).
+- **Natural Sciences & Technology**: Chemistry (8), Mathematics (7), Physics (4), Geology & Mountain Hazards (3), Civil Engineering & Technology (2), Mining Engineering (1), Electrical Engineering (1).
+- **Social Sciences**: Management Sciences (6), Economics (6), Politics & International Studies (4), Sociology & Anthropology (4).
+- **Arts & Humanities**: Educational Development (7), Linguistics & Literature (4), Psychology & Human Development (2), Media & Communication (2), Urdu & Regional Languages (2), Sports Sciences & Physical Education (1).
+- **Computing & Emerging Technologies**: Computer Science (3), Artificial Intelligence & Data Science (2), Information Technology (1), Software Engineering (1), Integrated Technologies (1).
+
+## Degree Levels
+- **BS / Undergraduate (4-Year)**: 8 semesters, minimum 130–136 credit hours; eligibility based on F.Sc, FA, A-Level, or equivalent per HEC criteria.
+- **MS / MPhil (2-Year Graduate)**: Coursework plus thesis; requires 16-year education and departmental admission test / GAT.
+- **PhD (3–5 Year Doctoral)**: Comprehensive examination and dissertation supervised by HEC-approved PhD faculty.
+
+## Official Key Offices Directory
+- **VC Office**: vcoffice@kiu.edu.pk | Ext. 103 | Ph: 960440
+- **Registrar Office**: registrar@kiu.edu.pk | Ext. 104 | Ph: 960019
+- **Finance / Treasurer**: treasurer@kiu.edu.pk | Ext. 107 | Ph: 960032
+- **Controller of Examinations**: controller.exams@kiu.edu.pk | Ext. 132 | Ph: 960070
+- **Director IT**: director.it@kiu.edu.pk | Ext. 105 | Ph: 960938
+
+## Key Links
+- [Public Gateway & Institutional Overview](https://kiu.edu.pk/)
+- [Faculties & Schools](https://kiu.edu.pk/?section=faculties)
+- [28 Academic Departments Directory](https://kiu.edu.pk/?section=departments)
+- [4 Regional Campuses](https://kiu.edu.pk/?section=campuses)
+- [Admissions & Digital Ecosystem Hub](https://kiu.edu.pk/?section=admissions)
+- [Announcements & Notices](https://kiu.edu.pk/?section=announcements)
+- [Quick Answers & FAQ](https://kiu.edu.pk/?section=faq)
+- [Official Offices & Contact](https://kiu.edu.pk/?section=contact)
