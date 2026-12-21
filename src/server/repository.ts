@@ -1,4 +1,5 @@
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
 import { createSeedDatabase, type CampusDatabaseState } from './seedData.ts';
 
@@ -19,10 +20,14 @@ export class JsonFileCampusRepository implements CampusRepository {
   public readonly backendMode = 'local-json-repository' as const;
   private state: CampusDatabaseState;
   private readonly filePath: string;
+  private persistenceWritable = true;
   private writeQueue: Promise<void> = Promise.resolve();
 
   constructor(filePath?: string) {
-    this.filePath = path.resolve(filePath || process.env.DATA_STORE_PATH || '.data/kiu-udc-store.json');
+    const defaultPath = process.env.VERCEL
+      ? path.join(os.tmpdir(), 'kiu-udc-store.json')
+      : '.data/kiu-udc-store.json';
+    this.filePath = path.resolve(filePath || process.env.DATA_STORE_PATH || defaultPath);
     this.state = this.loadOrInitialize();
   }
 
@@ -44,13 +49,19 @@ export class JsonFileCampusRepository implements CampusRepository {
   }
 
   private persistSync(nextState: CampusDatabaseState): void {
-    const dir = path.dirname(this.filePath);
-    if (!fs.existsSync(dir)) {
-      fs.mkdirSync(dir, { recursive: true });
+    if (!this.persistenceWritable) return;
+    try {
+      const dir = path.dirname(this.filePath);
+      if (!fs.existsSync(dir)) {
+        fs.mkdirSync(dir, { recursive: true });
+      }
+      const tmp = `${this.filePath}.tmp`;
+      fs.writeFileSync(tmp, JSON.stringify(nextState, null, 2), 'utf-8');
+      fs.renameSync(tmp, this.filePath);
+    } catch {
+      // Read-only serverless filesystem fallback: keep running in memory
+      this.persistenceWritable = false;
     }
-    const tmp = `${this.filePath}.tmp`;
-    fs.writeFileSync(tmp, JSON.stringify(nextState, null, 2), 'utf-8');
-    fs.renameSync(tmp, this.filePath);
   }
 
   async readState(): Promise<CampusDatabaseState> {

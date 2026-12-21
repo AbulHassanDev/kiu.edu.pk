@@ -27,10 +27,16 @@ export interface CallerContext {
 }
 
 export function isDemoRoleSwitcherEnabled(): boolean {
-  if (process.env.NODE_ENV === 'production' && process.env.ALLOW_DEMO_ROLE_SWITCHER !== 'true') {
+  if (process.env.ALLOW_DEMO_ROLE_SWITCHER === 'false') {
     return false;
   }
-  return process.env.ALLOW_DEMO_ROLE_SWITCHER !== 'false';
+  if (process.env.ALLOW_DEMO_ROLE_SWITCHER === 'true') {
+    return true;
+  }
+  if (process.env.VERCEL) {
+    return true;
+  }
+  return process.env.NODE_ENV !== 'production';
 }
 
 export function signSessionToken(userId: string, assignmentId: string): string {
